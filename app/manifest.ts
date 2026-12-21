@@ -17,6 +17,14 @@ export default async function manifest(): Promise<MetadataRoute.Manifest> {
     orientation: 'portrait',
     categories: ['education', 'jobs', 'utilities', 'productivity'],
     icons: [
+      ...(site.faviconUrl?.trim()
+        ? [{
+            src: site.faviconUrl.trim(),
+            sizes: 'any',
+            type: /\.svg$/i.test(site.faviconUrl) ? 'image/svg+xml' : /\.ico$/i.test(site.faviconUrl) ? 'image/x-icon' : undefined,
+            purpose: 'any' as const,
+          }]
+        : []),
       {
         src: '/icons/icon-192.png',
         sizes: '192x192',

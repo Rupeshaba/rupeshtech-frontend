@@ -13,6 +13,12 @@ const nextConfig = {
   experimental: {
     optimizePackageImports: ['lucide-react'],
   },
+  async rewrites() {
+    const backend = (process.env.BACKEND_URL || process.env.NEXT_PUBLIC_BACKEND_URL || 'http://localhost:3001').replace(/\/+$/, '');
+    return [
+      { source: '/api/media/:path*', destination: `${backend}/api/media/:path*` },
+    ];
+  },
   async redirects() {
     return [
       { source: '/jobs', destination: '/latest-jobs', permanent: true },

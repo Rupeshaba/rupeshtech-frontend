@@ -66,6 +66,8 @@ export interface SiteConfig {
   taglineHi: string;
   description: string;
   descriptionHi: string;
+  logoUrl: string;
+  faviconUrl: string;
   email: string;
   whatsappChannel: string;
   telegram: string;

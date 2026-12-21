@@ -227,8 +227,11 @@ export function extractHeadings(body?: string[]): { id: string; text: string }[]
   const seen = new Map<string, number>();
   const out: { id: string; text: string }[] = [];
   for (const line of body) {
-    if (!line.startsWith('## ')) continue;
-    const text = line.slice(3).trim();
+    let text = '';
+    if (line.startsWith('## ')) text = line.slice(3).trim();
+    else if (line.startsWith('### ')) text = line.slice(4).trim();
+    else continue;
+    if (!text) continue;
     const base = slugify(text) || 'section';
     const count = seen.get(base) ?? 0;
     seen.set(base, count + 1);
@@ -272,9 +275,18 @@ function renderInline(text: string) {
 export function ArticleBody({ body }: { body: string[] }) {
   const nodes: ReactNode[] = [];
   let bullets: string[] = [];
+  let ordered: string[] = [];
+  let paragraphs: string[] = [];
   const slugCounts = new Map<string, number>();
 
-  const flush = () => {
+  const headingId = (text: string) => {
+    const base = slugify(text) || 'section';
+    const count = slugCounts.get(base) ?? 0;
+    slugCounts.set(base, count + 1);
+    return count ? `${base}-${count + 1}` : base;
+  };
+
+  const flushList = () => {
     if (bullets.length) {
       nodes.push(
         <ul key={`ul-${nodes.length}`} className="mb-4 list-disc space-y-1.5 pl-5 text-sm leading-relaxed sm:text-base">
@@ -285,41 +297,89 @@ export function ArticleBody({ body }: { body: string[] }) {
       );
       bullets = [];
     }
+    if (ordered.length) {
+      nodes.push(
+        <ol key={`ol-${nodes.length}`} className="mb-4 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed sm:text-base">
+          {ordered.map((b, i) => (
+            <li key={i}>{renderInline(b)}</li>
+          ))}
+        </ol>,
+      );
+      ordered = [];
+    }
   };
 
-  for (const line of body) {
+  const flushParagraph = () => {
+    if (!paragraphs.length) return;
+    const text = paragraphs.join(' ').trim();
+    paragraphs = [];
+    if (!text) return;
+    nodes.push(
+      <p key={`p-${nodes.length}`} className="mb-4 text-sm leading-relaxed text-text-soft sm:text-base">
+        {renderInline(text)}
+      </p>,
+    );
+  };
+
+  const flush = () => {
+    flushParagraph();
+    flushList();
+  };
+
+  for (const rawLine of body) {
+    const line = rawLine.trim();
+    if (!line) {
+      flush();
+      continue;
+    }
     if (line.startsWith('## ')) {
       flush();
       const text = line.slice(3).trim();
-      const base = slugify(text) || 'section';
-      const count = slugCounts.get(base) ?? 0;
-      slugCounts.set(base, count + 1);
-      const id = count ? `${base}-${count + 1}` : base;
       nodes.push(
         <h2
           key={`h-${nodes.length}`}
-          id={id}
+          id={headingId(text)}
           className="mt-8 mb-3 scroll-mt-28 border-b border-border pb-2 font-display text-lg font-bold tracking-tight text-navy first:mt-0 dark:text-text sm:text-xl"
         >
           {renderInline(text)}
         </h2>,
       );
-    } else if (line.startsWith('- ')) {
-      bullets.push(line.slice(2));
     } else if (line.startsWith('### ')) {
       flush();
+      const text = line.slice(4).trim();
       nodes.push(
-        <h3 key={`h3-${nodes.length}`} className="mt-5 mb-2 text-base font-bold text-text">
-          {renderInline(line.slice(4))}
+        <h3 key={`h3-${nodes.length}`} id={headingId(text)} className="mt-5 mb-2 scroll-mt-28 text-base font-bold text-text">
+          {renderInline(text)}
         </h3>,
       );
-    } else {
+    } else if (line.startsWith('#### ')) {
       flush();
       nodes.push(
-        <p key={`p-${nodes.length}`} className="mb-4 text-sm leading-relaxed text-text-soft sm:text-base">
-          {renderInline(line)}
-        </p>,
+        <h4 key={`h4-${nodes.length}`} className="mt-4 mb-2 text-[0.95rem] font-bold text-text">
+          {renderInline(line.slice(5))}
+        </h4>,
       );
+    } else if (/^[-*]\s+/.test(line)) {
+      flushParagraph();
+      if (ordered.length) flushList();
+      bullets.push(line.replace(/^[-*]\s+/, ''));
+    } else if (/^\d+[.)]\s+/.test(line)) {
+      flushParagraph();
+      if (bullets.length) flushList();
+      ordered.push(line.replace(/^\d+[.)]\s+/, ''));
+    } else if (line.startsWith('> ')) {
+      flush();
+      nodes.push(
+        <blockquote key={`q-${nodes.length}`} className="mb-4 rounded-r-btn border-l-4 border-primary-300 bg-surface-2/50 px-4 py-3 text-sm italic leading-relaxed text-text-soft sm:text-base">
+          {renderInline(line.slice(2))}
+        </blockquote>,
+      );
+    } else if (/^[-*_]{3,}$/.test(line)) {
+      flush();
+      nodes.push(<hr key={`hr-${nodes.length}`} className="my-6 border-border" />);
+    } else {
+      flushList();
+      paragraphs.push(line);
     }
   }
   flush();

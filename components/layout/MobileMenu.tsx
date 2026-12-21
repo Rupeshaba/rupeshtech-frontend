@@ -76,7 +76,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
       >
         <div className="flex items-center justify-between border-b border-border bg-surface px-4 py-3.5">
           <Link href="/" onClick={onClose} className="flex items-center gap-2" aria-label="Rupesh Tech Home">
-            <BrandLogo subtitle={false} />
+            <BrandLogo subtitle={false} logoUrl={site.logoUrl} />
           </Link>
           <button
             ref={closeRef}

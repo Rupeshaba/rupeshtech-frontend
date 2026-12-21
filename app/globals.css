@@ -358,6 +358,32 @@
   }
 }
 
+
+/* Immediate pressed feedback for links, buttons and form submit controls. */
+a[href], button, summary, [role="button"], label[for] {
+  -webkit-tap-highlight-color: transparent;
+}
+a[href]:active, button:active, summary:active, [role="button"]:active, label[for]:active,
+[data-pressed="true"] {
+  scale: 0.975;
+  filter: brightness(0.92);
+  opacity: 0.9;
+}
+button:disabled:active, [aria-disabled="true"]:active {
+  scale: 1;
+  filter: none;
+  opacity: 0.6;
+}
+
+.nav-progress-bar {
+  animation: rt-progress 1.1s ease-in-out infinite;
+}
+
+@keyframes rt-progress {
+  0% { transform: translateX(-110%); }
+  100% { transform: translateX(360%); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

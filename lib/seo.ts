@@ -4,6 +4,13 @@ import type { Post } from '@/lib/types';
 import { getPostStatus } from '@/lib/contentStatus';
 import { configuredSocials } from '@/lib/siteSocials';
 
+function absoluteAsset(siteUrl: string, value: string | undefined, fallback: string): string {
+  const raw = (value ?? '').trim();
+  if (!raw) return `${siteUrl}${fallback}`;
+  if (/^https?:\/\//i.test(raw)) return raw;
+  return `${siteUrl}${raw.startsWith('/') ? raw : `/${raw}`}`;
+}
+
 export function getDefaultMetadata(): Metadata {
   const site = getSiteSync();
   return {
@@ -50,6 +57,15 @@ export function getDefaultMetadata(): Metadata {
     googleBot: { index: true, follow: true, 'max-image-preview': 'large' },
   },
   alternates: { canonical: '/' },
+  ...(site.faviconUrl?.trim()
+    ? {
+        icons: {
+          icon: [{ url: site.faviconUrl.trim() }],
+          shortcut: [site.faviconUrl.trim()],
+          apple: [site.faviconUrl.trim()],
+        },
+      }
+    : {}),
   };
 }
 
@@ -105,7 +121,7 @@ export function organizationJsonLd() {
     email: site.email,
     logo: {
       '@type': 'ImageObject',
-      url: `${site.url}/icons/icon-512.png`,
+      url: absoluteAsset(site.url, site.logoUrl, '/icons/icon-512.png'),
       width: 512,
       height: 512,
     },
@@ -152,7 +168,7 @@ export function articleJsonLd(post: Post) {
       '@type': 'Organization',
       name: site.name,
       url: site.url,
-      logo: { '@type': 'ImageObject', url: `${site.url}/icons/icon-512.png` },
+      logo: { '@type': 'ImageObject', url: absoluteAsset(site.url, site.logoUrl, '/icons/icon-512.png') },
     },
   } as Record<string, unknown>;
 

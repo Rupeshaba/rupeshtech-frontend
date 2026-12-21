@@ -69,7 +69,7 @@ export function Footer() {
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <Link href="/" className="flex items-center">
-              <BrandLogo tone="onDark" />
+              <BrandLogo tone="onDark" logoUrl={site.logoUrl} />
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/65">
               {t(

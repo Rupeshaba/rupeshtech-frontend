@@ -10,9 +10,11 @@ import { MobileMenu } from './MobileMenu';
 import { BrandLogo } from './BrandLogo';
 import { primaryNav, examNav, isActive } from './nav';
 import { useLang } from '@/components/i18n/LanguageProvider';
+import { useContent } from '@/components/ContentProvider';
 
 export function Header() {
   const { lang } = useLang();
+  const { site } = useContent();
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const label = (en: string, hi: string) => (lang === 'hi' ? hi : en);
@@ -22,7 +24,7 @@ export function Header() {
       <header className="sticky top-0 z-40 border-b border-border bg-surface/95 backdrop-blur supports-[backdrop-filter]:bg-surface/85">
         <div className="container-page flex h-16 items-center gap-2 sm:gap-3">
           <Link href="/" className="flex min-w-0 shrink-0 items-center" aria-label="Rupesh Tech Home">
-            <BrandLogo />
+            <BrandLogo logoUrl={site.logoUrl} />
           </Link>
 
           <nav className="mx-auto hidden items-center gap-0.5 xl:flex" aria-label="Main navigation">

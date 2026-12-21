@@ -19,6 +19,8 @@ const FALLBACK_SITE: SiteConfig = {
     'RupeshTech (rupeshtech.in) — India ki trusted website for latest sarkari jobs, results, admit cards, answer keys, admission, syllabus, scholarship, sarkari yojana plus free PDF, image and form-filling tools.',
   descriptionHi:
     'RupeshTech (rupeshtech.in) — भारत की भरोसेमंद वेबसाइट: लेटेस्ट सरकारी नौकरी, रिजल्ट, एडमिट कार्ड, आंसर की, एडमिशन, सिलेबस, स्कॉलरशिप, सरकारी योजना और फ्री PDF/इमेज टूल्स।',
+  logoUrl: '',
+  faviconUrl: '',
   email: 'contact@rupeshtech.in',
   whatsappChannel: 'https://whatsapp.com/channel/',
   telegram: 'https://t.me/',
@@ -46,6 +48,8 @@ function normalizeSite(raw: Partial<SiteConfig> | null): SiteConfig {
     merged.url = (merged.url || FALLBACK_SITE.url).replace(/\/+$/, '');
     merged.domain = merged.domain || FALLBACK_SITE.domain;
   }
+  merged.logoUrl = typeof merged.logoUrl === 'string' ? merged.logoUrl : '';
+  merged.faviconUrl = typeof merged.faviconUrl === 'string' ? merged.faviconUrl : '';
   return merged;
 }
 

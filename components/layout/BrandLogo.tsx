@@ -34,19 +34,25 @@ export function BrandLogo({
   subtitle = true,
   tone = 'auto',
   className = '',
+  logoUrl = '',
 }: {
   subtitle?: boolean;
   tone?: 'auto' | 'onDark';
   className?: string;
+  logoUrl?: string;
 }) {
   const word = tone === 'onDark' ? 'text-white' : 'text-navy dark:text-white';
   const tech = tone === 'onDark' ? 'text-primary-300' : 'text-primary-600 dark:text-primary-300';
   const sub = tone === 'onDark' ? 'text-white/70' : 'text-muted';
   return (
     <span className={`flex items-center gap-2.5 ${className}`}>
-      <span className="grid h-9 w-9 shrink-0 place-items-center rounded-[11px] bg-primary-600 text-white shadow-sm ring-1 ring-primary-700/20">
-        <BrandMark className="h-5 w-5" />
-      </span>
+      {logoUrl ? (
+        <img src={logoUrl} alt="" className="h-9 w-auto max-w-[120px] shrink-0 object-contain" />
+      ) : (
+        <span className="grid h-9 w-9 shrink-0 place-items-center rounded-[11px] bg-primary-600 text-white shadow-sm ring-1 ring-primary-700/20">
+          <BrandMark className="h-5 w-5" />
+        </span>
+      )}
       <span className="leading-none">
         <span className={`block font-display text-[1.05rem] font-extrabold tracking-tight sm:text-[1.15rem] ${word}`}>
           Rupesh <span className={tech}>Tech</span>

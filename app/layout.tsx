@@ -6,6 +6,7 @@ import { LanguageProvider } from '@/components/i18n/LanguageProvider';
 import { getDefaultMetadata, organizationJsonLd, websiteJsonLd } from '@/lib/seo';
 import { ensureContent } from '@/lib/content';
 import { JsonLd } from '@/components/ui';
+import { ClickFeedback } from '@/components/ClickFeedback';
 
 const inter = localFont({
   src: './fonts/inter-var.woff2',
@@ -44,6 +45,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body>
+        <ClickFeedback />
         <ThemeProvider>
           <LanguageProvider>{children}</LanguageProvider>
         </ThemeProvider>
