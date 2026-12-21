@@ -12,13 +12,13 @@
   "dependencies": {
     "browser-image-compression": "2.0.2",
     "clsx": "2.1.1",
-    "jszip": "^3.10.2",
     "jspdf": "2.5.2",
+    "jszip": "^3.10.2",
     "lucide-react": "0.469.0",
-    "next": "15.1.6",
+    "next": "15.5.31",
     "pdf-lib": "1.17.1",
-    "react": "19.0.0",
-    "react-dom": "19.0.0",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
     "tailwind-merge": "2.6.0"
   },
   "devDependencies": {
