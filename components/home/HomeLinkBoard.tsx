@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ArrowRight, ChevronRight, FileText } from 'lucide-react';
+import { ArrowRight, FileText } from 'lucide-react';
 import { CategoryIcon } from '@/components/CategoryIcon';
 import { T } from '@/components/i18n/T';
 import { getAllPosts, getCategories } from '@/lib/content';
@@ -53,7 +53,7 @@ export function HomeLinkBoard() {
           <section
             key={slug}
             aria-labelledby={`board-${slug}`}
-            className="overflow-hidden rounded-[6px] border border-border bg-surface shadow-sm"
+            className="overflow-hidden rounded border border-border bg-surface shadow-sm"
           >
             <div className="flex items-center justify-between gap-2 px-3 py-2 text-white" style={{ backgroundColor: color }}>
               <h2 id={`board-${slug}`} className="flex min-w-0 items-center gap-2 text-[13px] font-extrabold uppercase tracking-wide">
@@ -73,10 +73,10 @@ export function HomeLinkBoard() {
                   <li key={post.slug}>
                     <Link
                       href={`/${post.category}/${post.slug}`}
-                      className="group flex items-start gap-2 px-3 py-2 text-[12.5px] leading-snug text-text-soft transition-colors hover:bg-primary-50/70 hover:text-primary-800 dark:hover:bg-primary-500/10 dark:hover:text-primary-200 sm:text-[13px]"
+                      className="group flex items-start gap-2 px-2.5 py-2 text-[12px] leading-snug text-text-soft transition-colors hover:bg-surface-2 hover:text-primary-700 dark:hover:text-primary-500/10 dark:hover:text-primary-200"
                     >
-                      <ChevronRight className="mt-0.5 h-3.5 w-3.5 shrink-0" style={{ color }} aria-hidden="true" />
-                      <span className="min-w-0 flex-1 font-semibold group-hover:underline">
+                      <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full" style={{ backgroundColor: color }} aria-hidden="true" />
+                      <span className="min-w-0 flex-1 font-medium group-hover:underline">
                         <T en={post.title} hi={post.titleHi} />
                       </span>
                       {post.badge === 'new' ? (

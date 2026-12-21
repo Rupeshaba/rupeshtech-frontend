@@ -9,7 +9,7 @@ export function LangToggle({ className = '' }: { className?: string }) {
       type="button"
       onClick={toggle}
       aria-label={lang === 'hi' ? 'भाषा बदलें (अंग्रेज़ी में देखें)' : 'Change language (view in Hindi)'}
-      className={`inline-flex h-11 items-center rounded-btn border border-border bg-surface px-3 text-xs font-semibold text-text-soft transition-colors hover:bg-surface-2 hover:text-text sm:text-sm ${className}`}
+      className={`inline-flex h-9 items-center rounded-md border border-border bg-surface px-2.5 text-[11px] font-semibold text-text-soft transition-colors hover:bg-surface-2 hover:text-text sm:px-3 sm:text-xs ${className}`}
     >
       {lang === 'hi' ? 'हिंदी' : 'English'}
     </button>

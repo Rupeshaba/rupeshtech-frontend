@@ -22,7 +22,7 @@ export function Header() {
   return (
     <>
       <header className="sticky top-0 z-40 border-b border-primary-900/20 bg-surface/95 shadow-sm backdrop-blur supports-[backdrop-filter]:bg-surface/90">
-        <div className="container-page flex h-14 items-center gap-2 sm:h-16 sm:gap-3">
+        <div className="container-page flex h-11 items-center gap-2 sm:h-[52px] sm:gap-3">
           <Link href="/" className="flex min-w-0 shrink-0 items-center" aria-label="Rupesh Tech Home">
             <BrandLogo logoUrl={site.logoUrl} />
           </Link>
@@ -31,7 +31,7 @@ export function Header() {
             <Link
               href="/search"
               aria-label={label('Search updates', 'अपडेट खोजें')}
-              className="hidden h-11 items-center gap-2 rounded-pill border border-border bg-surface-2 px-3 text-sm text-muted transition-colors hover:border-primary-200 hover:bg-surface hover:text-primary-700 dark:hover:border-primary-500/30 dark:hover:text-primary-200 md:inline-flex lg:w-64 xl:w-80"
+              className="hidden h-9 items-center gap-2 rounded-full border border-border bg-surface-2 px-3 text-sm text-muted transition-colors hover:border-primary-200 hover:bg-surface hover:text-primary-700 dark:hover:border-primary-500/30 dark:hover:text-primary-200 md:inline-flex lg:w-64 xl:w-72"
             >
               <Search className="h-[17px] w-[17px] shrink-0" aria-hidden="true" />
               <span className="truncate">{label('Search jobs, results, exams…', 'नौकरी, रिजल्ट, परीक्षा खोजें…')}</span>
@@ -41,7 +41,7 @@ export function Header() {
             <button
               type="button"
               onClick={() => setOpen(true)}
-              className="inline-flex h-11 w-11 items-center justify-center rounded-btn border border-border bg-surface text-text-soft transition-colors hover:bg-surface-2 hover:text-text lg:hidden"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-border bg-surface text-text-soft transition-colors hover:bg-surface-2 hover:text-text lg:hidden"
               aria-label={label('Open menu', 'मेनू खोलें')}
               aria-expanded={open}
               aria-haspopup="dialog"
@@ -52,7 +52,7 @@ export function Header() {
           </div>
         </div>
 
-        <nav className="hidden border-t border-white/10 bg-gradient-to-r from-primary-800 to-primary-700 lg:block" aria-label="Main navigation">
+        <nav className="hidden border-t border-white/10 bg-gradient-to-r from-primary-900 to-primary-800 lg:block" aria-label="Main navigation">
           <div className="container-page flex items-center justify-center gap-0.5 xl:gap-1">
             {primaryNav.map((item) => {
               const active = isActive(pathname, item.href);
@@ -61,7 +61,7 @@ export function Header() {
                   key={item.key}
                   href={item.href}
                   aria-current={active ? 'page' : undefined}
-                  className={`inline-flex h-9 items-center border-b-2 px-3 text-[12.5px] font-bold transition-colors xl:px-3.5 ${
+                  className={`inline-flex h-8 items-center border-b-2 px-2.5 text-[12px] font-bold transition-colors xl:px-3 ${
                     active
                       ? 'border-gold-400 bg-white/10 text-white'
                       : 'border-transparent text-white/85 hover:border-gold-300/60 hover:bg-white/10 hover:text-white'
@@ -73,7 +73,7 @@ export function Header() {
             })}
 
             <details className="group relative">
-              <summary className="flex h-9 cursor-pointer list-none items-center gap-1 border-b-2 border-transparent px-3 text-[12.5px] font-bold text-white/85 transition-colors hover:border-gold-300/60 hover:bg-white/10 hover:text-white xl:px-3.5">
+              <summary className="flex h-8 cursor-pointer list-none items-center gap-1 border-b-2 border-transparent px-2.5 text-[12px] font-bold text-white/85 transition-colors hover:border-gold-300/60 hover:bg-white/10 hover:text-white xl:px-3">
                 {label('More', 'और देखें')}
                 <ChevronDown className="h-3.5 w-3.5 transition-transform group-open:rotate-180" aria-hidden="true" />
               </summary>
@@ -103,7 +103,7 @@ export function Header() {
         </nav>
 
         <nav
-          className="flex gap-1 overflow-x-auto border-t border-border bg-surface-2/80 px-3 py-1 [scrollbar-width:none] lg:hidden [&::-webkit-scrollbar]:hidden"
+          className="flex gap-1 overflow-x-auto border-t border-border bg-surface-2/80 px-2.5 py-1 [scrollbar-width:none] lg:hidden [&::-webkit-scrollbar]:hidden"
           aria-label="Quick links"
         >
           {primaryNav.map((item) => {
@@ -113,7 +113,7 @@ export function Header() {
                 key={item.key}
                 href={item.href}
                 aria-current={active ? 'page' : undefined}
-                className={`shrink-0 whitespace-nowrap rounded-pill px-2.5 py-1 text-[11px] font-bold transition-colors ${
+                className={`shrink-0 whitespace-nowrap rounded-full px-2.5 py-1 text-[10px] font-bold transition-colors ${
                   active
                     ? 'bg-primary-600 text-white'
                     : 'text-text-soft hover:bg-surface hover:text-primary-700 dark:hover:text-primary-200'

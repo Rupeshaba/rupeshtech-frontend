@@ -1,10 +1,8 @@
 import Link from 'next/link';
-import { ArrowUpRight, CheckCircle2, Clock3, FileText, Search, Sparkles } from 'lucide-react';
+import { CheckCircle2 } from 'lucide-react';
 import { Container } from '@/components/ui';
 import { SearchBox } from '@/components/layout/SearchBox';
 import { T } from '@/components/i18n/T';
-import type { Post } from '@/lib/types';
-import { formatDate } from '@/lib/utils';
 
 const QUICK_LINKS = [
   { href: '/latest-jobs', en: 'Latest Jobs', hi: 'लेटेस्ट जॉब्स' },
@@ -15,80 +13,31 @@ const QUICK_LINKS = [
   { href: '/syllabus', en: 'Syllabus', hi: 'सिलेबस' },
 ];
 
-export function HomeClassicIntro({ latest }: { latest: Post[] }) {
+export function HomeClassicIntro() {
   return (
-    <section className="relative overflow-hidden border-b border-primary-900/30 bg-gradient-to-br from-[#071a52] via-primary-800 to-primary-600 text-white">
-      <div className="pointer-events-none absolute inset-0 opacity-25 [background-image:radial-gradient(circle_at_15%_15%,rgba(255,255,255,0.35),transparent_28%),radial-gradient(circle_at_85%_25%,rgba(245,179,1,0.38),transparent_24%)]" aria-hidden="true" />
-      <Container className="relative py-4 sm:py-5">
-        <div className="grid items-center gap-4 lg:grid-cols-[minmax(0,1fr)_340px]">
-          <div className="min-w-0">
-            <p className="inline-flex items-center gap-1.5 rounded-pill border border-white/20 bg-white/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-gold-200">
-              <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
-              <T en="Official-source checked Sarkari updates" hi="आधिकारिक स्रोत से जांचे गए सरकारी अपडेट" />
-            </p>
-            <h1 className="mt-2 max-w-3xl font-display text-[1.4rem] font-extrabold leading-[1.2] tracking-tight sm:text-3xl lg:text-[2rem]">
-              <T en="Sarkari Result, Online Form, Admit Card & Result 2026" hi="सरकारी रिजल्ट, ऑनलाइन फॉर्म, एडमिट कार्ड और रिजल्ट 2026" />
-            </h1>
-            <p className="mt-2 max-w-2xl text-[13px] leading-relaxed text-white/80 sm:text-sm">
-              <T
-                en="Latest government jobs, results, admit cards, answer keys, admission, syllabus and free online tools — one clean, fast and mobile-friendly place."
-                hi="लेटेस्ट सरकारी नौकरी, रिजल्ट, एडमिट कार्ड, आंसर की, एडमिशन, सिलेबस और फ्री ऑनलाइन टूल्स — एक ही तेज़ और मोबाइल-फ्रेंडली जगह।"
-              />
-            </p>
-            <div className="mt-3 max-w-xl">
-              <SearchBox size="lg" withButton />
-            </div>
-            <div className="mt-2.5 flex flex-wrap items-center gap-1.5">
-              <span className="mr-1 hidden items-center gap-1 text-[11px] font-bold uppercase tracking-wider text-white/60 sm:inline-flex">
-                <Search className="h-3.5 w-3.5" aria-hidden="true" /> <T en="Popular" hi="लोकप्रिय" />
-              </span>
-              {QUICK_LINKS.map((item) => (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className="rounded-pill border border-white/15 bg-white/10 px-2.5 py-1 text-[11px] font-semibold text-white/90 transition-colors hover:bg-white/20 sm:text-xs"
-                >
-                  <T en={item.en} hi={item.hi} />
-                </Link>
-              ))}
-            </div>
+    <section className="relative overflow-hidden border-b border-primary-900/20 bg-gradient-to-r from-[#0b1f5f] via-primary-800 to-primary-700 text-white">
+      <div className="pointer-events-none absolute inset-0 opacity-20 [background-image:radial-gradient(circle_at_10%_20%,rgba(255,214,10,.45),transparent_22%),radial-gradient(circle_at_85%_30%,rgba(255,255,255,.25),transparent_25%)]" aria-hidden="true" />
+      <Container className="relative py-3 sm:py-4">
+        <div className="mx-auto max-w-4xl">
+          <p className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-gold-200">
+            <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
+            <T en="Fast Sarkari Updates" hi="तेज़ सरकारी अपडेट" />
+          </p>
+          <h1 className="mt-2 font-display text-[1.35rem] font-extrabold leading-tight tracking-tight sm:text-[1.9rem]">
+            <T en="Sarkari Result, Online Form, Admit Card & Result" hi="सरकारी रिजल्ट, ऑनलाइन फॉर्म, एडमिट कार्ड और रिजल्ट" />
+          </h1>
+          <p className="mt-1.5 max-w-2xl text-[12px] leading-relaxed text-white/80 sm:text-sm">
+            <T en="Latest Jobs, Result, Admit Card, Answer Key, Admission aur important updates ek jagah." hi="लेटेस्ट जॉब, रिजल्ट, एडमिट कार्ड, आंसर की, एडमिशन और जरूरी अपडेट एक जगह।" />
+          </p>
+          <div className="mt-3 max-w-2xl">
+            <SearchBox size="md" withButton />
           </div>
-
-          <div className="rounded-card border border-white/15 bg-white/10 p-2.5 shadow-lg backdrop-blur-sm sm:p-3">
-            <div className="mb-2 flex items-center justify-between gap-2">
-              <p className="flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-gold-200">
-                <Sparkles className="h-3.5 w-3.5" aria-hidden="true" /> <T en="Latest Updates" hi="लेटेस्ट अपडेट" />
-              </p>
-              <Link href="/search" className="inline-flex items-center gap-0.5 text-[11px] font-bold text-white/80 hover:text-white">
-                <T en="View all" hi="सभी देखें" /> <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+          <div className="mt-2.5 flex flex-wrap gap-1.5">
+            {QUICK_LINKS.map((item) => (
+              <Link key={item.href} href={item.href} className="rounded-full border border-white/15 bg-white/10 px-2.5 py-1 text-[11px] font-semibold text-white/95 transition hover:bg-white/20">
+                <T en={item.en} hi={item.hi} />
               </Link>
-            </div>
-            {latest.length ? (
-              <ul className="space-y-1">
-                {latest.slice(0, 4).map((post) => (
-                  <li key={post.slug}>
-                    <Link
-                      href={`/${post.category}/${post.slug}`}
-                      className="group flex items-start gap-2 rounded-btn px-2 py-1 text-[12px] leading-snug text-white/90 transition-colors hover:bg-white/10 hover:text-white"
-                    >
-                      <FileText className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold-300" aria-hidden="true" />
-                      <span className="min-w-0 flex-1">
-                        <span className="line-clamp-2 font-semibold group-hover:underline">
-                          <T en={post.title} hi={post.titleHi} />
-                        </span>
-                        <span className="mt-0.5 flex items-center gap-1 text-[10px] font-medium text-white/55">
-                          <Clock3 className="h-2.5 w-2.5" aria-hidden="true" /> {formatDate(post.publishedAt)}
-                        </span>
-                      </span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            ) : (
-              <p className="rounded-btn bg-white/10 px-3 py-4 text-center text-xs text-white/75">
-                <T en="New updates are being verified. Check back shortly." hi="नए अपडेट सत्यापित किए जा रहे हैं। थोड़ी देर बाद देखें।" />
-              </p>
-            )}
+            ))}
           </div>
         </div>
       </Container>

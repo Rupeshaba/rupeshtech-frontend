@@ -47,7 +47,7 @@ export function BrandLogo({
   return (
     <span className={`flex items-center gap-2.5 ${className}`}>
       {logoUrl ? (
-        <img src={logoUrl} alt="" className="h-9 w-auto max-w-[120px] shrink-0 object-contain" />
+        <img src={logoUrl} alt="" className="h-9 w-auto max-w-[150px] shrink-0 object-contain sm:h-10 sm:max-w-[180px]" />
       ) : (
         <span className="grid h-9 w-9 shrink-0 place-items-center rounded-[11px] bg-primary-600 text-white shadow-sm ring-1 ring-primary-700/20">
           <BrandMark className="h-5 w-5" />

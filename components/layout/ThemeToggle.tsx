@@ -12,7 +12,7 @@ export function ThemeToggle({ className = '' }: { className?: string }) {
       type="button"
       onClick={toggle}
       aria-label={theme === 'dark' ? t('Switch to light mode', 'लाइट मोड पर जाएं') : t('Switch to dark mode', 'डार्क मोड पर जाएं')}
-      className={`inline-flex h-11 w-11 items-center justify-center rounded-btn border border-border bg-surface text-text-soft transition-colors hover:bg-surface-2 hover:text-text ${className}`}
+      className={`inline-flex h-9 w-9 items-center justify-center rounded-md border border-border bg-surface text-text-soft transition-colors hover:bg-surface-2 hover:text-text ${className}`}
     >
       {theme === 'dark' ? <Sun className="h-[18px] w-[18px]" /> : <Moon className="h-[18px] w-[18px]" />}
     </button>
