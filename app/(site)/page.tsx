@@ -1,35 +1,22 @@
-import {
-  Briefcase,
-  FileText,
-  KeyRound,
-  LayoutGrid,
-  ShieldCheck,
-  Timer,
-  Trophy,
-} from 'lucide-react';
+import { Briefcase, LayoutGrid, ShieldCheck, Timer } from 'lucide-react';
 import { Container } from '@/components/ui';
-import { HomeHero } from '@/components/home/HomeHero';
+import { HomeClassicIntro } from '@/components/home/HomeClassicIntro';
+import { HomeQuickLinks } from '@/components/home/HomeQuickLinks';
+import { HomeLinkBoard } from '@/components/home/HomeLinkBoard';
 import { HomeSectionHeading } from '@/components/home/HomeSectionHeading';
 import { HomeClosingSoon } from '@/components/home/HomeClosingSoon';
 import { HomeCategoryGrid } from '@/components/home/HomeCategoryGrid';
-import { HomeJobCard } from '@/components/home/HomeJobCard';
-import { HomeInfoPanel } from '@/components/home/HomeInfoPanel';
 import { HomeTrustStrip } from '@/components/home/HomeTrustStrip';
 import { ToolsShowcase } from '@/components/ToolsShowcase';
 import { SubscribeSection } from '@/components/SubscribeSection';
 import { T } from '@/components/i18n/T';
-import { ensureContent, getAllPosts, getPostsByCategory } from '@/lib/content';
+import { ensureContent, getAllPosts } from '@/lib/content';
 import { getPostStatus, isExpiredPost } from '@/lib/contentStatus';
 
 export default async function HomePage() {
   await ensureContent();
   const all = getAllPosts();
   const active = all.filter((p) => !isExpiredPost(p));
-
-  const latestJobs = getPostsByCategory('latest-jobs').filter((p) => !isExpiredPost(p)).slice(0, 6);
-  const results = getPostsByCategory('result').filter((p) => !isExpiredPost(p)).slice(0, 4);
-  const admitCards = getPostsByCategory('admit-card').filter((p) => !isExpiredPost(p)).slice(0, 4);
-  const answerKeys = getPostsByCategory('answer-key').filter((p) => !isExpiredPost(p)).slice(0, 4);
 
   const upcoming = active
     .filter((p) => Boolean(p.lastDate))
@@ -40,10 +27,32 @@ export default async function HomePage() {
 
   return (
     <>
-      <HomeHero />
+      <HomeClassicIntro latest={active.slice(0, 5)} />
+      <HomeQuickLinks />
+
+      <section className="section-space" aria-labelledby="home-board-heading">
+        <Container>
+          <HomeSectionHeading
+            id="home-board-heading"
+            icon={<Briefcase className="h-[18px] w-[18px]" aria-hidden="true" />}
+            titleEn="Sarkari Result & Latest Updates"
+            titleHi="सरकारी रिजल्ट और लेटेस्ट अपडेट"
+            href="/latest-jobs"
+            linkEn="All Jobs"
+            linkHi="सभी जॉब्स"
+          />
+          <HomeLinkBoard />
+          <p className="mt-4 rounded-btn border border-primary-100 bg-primary-50/70 px-3 py-2.5 text-xs leading-relaxed text-primary-900 dark:border-primary-500/20 dark:bg-primary-500/10 dark:text-primary-100">
+            <T
+              en="Every post includes exam dates, application fee, age limit, vacancy details, eligibility and official links. Always verify the latest information on the official website before applying."
+              hi="हर पोस्ट में परीक्षा तिथियां, आवेदन शुल्क, आयु सीमा, पदों की जानकारी, पात्रता और आधिकारिक लिंक दिए जाते हैं। आवेदन से पहले आधिकारिक वेबसाइट पर नवीनतम जानकारी ज़रूर जांचें।"
+            />
+          </p>
+        </Container>
+      </section>
 
       {deadlinePosts.length ? (
-        <section className="pt-9 sm:pt-12" aria-labelledby="home-deadlines-heading">
+        <section className="border-y border-border bg-surface-2/40 py-8 sm:py-10" aria-labelledby="home-deadlines-heading">
           <Container>
             <HomeSectionHeading
               id="home-deadlines-heading"
@@ -58,74 +67,6 @@ export default async function HomePage() {
           </Container>
         </section>
       ) : null}
-
-      <section className="section-space" aria-labelledby="home-latest-heading">
-        <Container>
-          <HomeSectionHeading
-            id="home-latest-heading"
-            icon={<Briefcase className="h-[18px] w-[18px]" aria-hidden="true" />}
-            titleEn="Latest Jobs"
-            titleHi="लेटेस्ट सरकारी नौकरियां"
-            href="/latest-jobs"
-          />
-          {latestJobs.length ? (
-            <>
-              <div className="grid gap-3.5 md:grid-cols-2 md:gap-4 lg:grid-cols-3">
-                {latestJobs.map((p) => (
-                  <HomeJobCard key={p.slug} post={p} />
-                ))}
-              </div>
-              <p className="mt-4 text-xs leading-relaxed text-muted">
-                <T
-                  en="Official application links are added only after verification. A card marked “Link Unavailable” has no working official link yet — open the post for details and check back."
-                  hi="आधिकारिक आवेदन लिंक सत्यापन के बाद ही जोड़े जाते हैं। “लिंक उपलब्ध नहीं” वाले कार्ड का आधिकारिक लिंक अभी उपलब्ध नहीं है — विवरण के लिए पोस्ट खोलें और दोबारा देखें।"
-                />
-              </p>
-            </>
-          ) : (
-            <p className="card-quiet px-4 py-8 text-center text-sm text-muted">
-              <T
-                en="No active job notifications right now. Expired notifications remain available on the category page."
-                hi="अभी कोई सक्रिय नौकरी सूचना नहीं। बंद हो चुकी सूचनाएं श्रेणी पेज पर उपलब्ध हैं।"
-              />
-            </p>
-          )}
-        </Container>
-      </section>
-
-      <section className="border-y border-border bg-surface-2/40 py-10 sm:py-12" aria-label="Quick updates">
-        <Container>
-          <div className="grid gap-4 lg:grid-cols-3">
-            <HomeInfoPanel
-              id="home-results-heading"
-              icon={<Trophy className="h-4 w-4" aria-hidden="true" />}
-              titleEn="Results"
-              titleHi="रिजल्ट"
-              href="/result"
-              posts={results}
-              variant="compact"
-            />
-            <HomeInfoPanel
-              id="home-admit-heading"
-              icon={<FileText className="h-4 w-4" aria-hidden="true" />}
-              titleEn="Admit Cards"
-              titleHi="एडमिट कार्ड"
-              href="/admit-card"
-              posts={admitCards}
-              variant="compact"
-            />
-            <HomeInfoPanel
-              id="home-answer-heading"
-              icon={<KeyRound className="h-4 w-4" aria-hidden="true" />}
-              titleEn="Answer Keys"
-              titleHi="आंसर की"
-              href="/answer-key"
-              posts={answerKeys}
-              variant="compact"
-            />
-          </div>
-        </Container>
-      </section>
 
       <section className="section-space" aria-labelledby="home-categories-heading">
         <Container>

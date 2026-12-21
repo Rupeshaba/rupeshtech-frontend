@@ -26,57 +26,57 @@ export type SectionTone =
 const sectionToneStyles: Record<SectionTone, { card: string; header: string; icon: string; title: string }> = {
   primary: {
     card: 'border-primary-200/80 dark:border-primary-500/25',
-    header: 'bg-gradient-to-r from-primary-50 via-primary-50/50 to-transparent dark:from-primary-500/15 dark:via-primary-500/5',
-    icon: 'bg-primary-100 text-primary-700 ring-primary-200 dark:bg-primary-500/20 dark:text-primary-200 dark:ring-primary-500/30',
-    title: 'text-primary-950 dark:text-text',
+    header: 'bg-gradient-to-r from-primary-700 to-primary-600',
+    icon: 'bg-white/15 text-white ring-white/25',
+    title: 'text-white',
   },
   dates: {
     card: 'border-amber-200/80 dark:border-amber-500/25',
-    header: 'bg-gradient-to-r from-amber-50 via-orange-50/70 to-transparent dark:from-amber-500/15 dark:via-orange-500/5',
-    icon: 'bg-amber-100 text-amber-700 ring-amber-200 dark:bg-amber-500/20 dark:text-amber-200 dark:ring-amber-500/30',
-    title: 'text-amber-950 dark:text-text',
+    header: 'bg-gradient-to-r from-amber-600 to-orange-600',
+    icon: 'bg-white/15 text-white ring-white/25',
+    title: 'text-white',
   },
   fee: {
     card: 'border-emerald-200/80 dark:border-emerald-500/25',
-    header: 'bg-gradient-to-r from-emerald-50 via-teal-50/70 to-transparent dark:from-emerald-500/15 dark:via-teal-500/5',
-    icon: 'bg-emerald-100 text-emerald-700 ring-emerald-200 dark:bg-emerald-500/20 dark:text-emerald-200 dark:ring-emerald-500/30',
-    title: 'text-emerald-950 dark:text-text',
+    header: 'bg-gradient-to-r from-emerald-700 to-teal-600',
+    icon: 'bg-white/15 text-white ring-white/25',
+    title: 'text-white',
   },
   age: {
     card: 'border-violet-200/80 dark:border-violet-500/25',
-    header: 'bg-gradient-to-r from-violet-50 via-purple-50/70 to-transparent dark:from-violet-500/15 dark:via-purple-500/5',
-    icon: 'bg-violet-100 text-violet-700 ring-violet-200 dark:bg-violet-500/20 dark:text-violet-200 dark:ring-violet-500/30',
-    title: 'text-violet-950 dark:text-text',
+    header: 'bg-gradient-to-r from-violet-700 to-purple-600',
+    icon: 'bg-white/15 text-white ring-white/25',
+    title: 'text-white',
   },
   vacancy: {
     card: 'border-sky-200/80 dark:border-sky-500/25',
-    header: 'bg-gradient-to-r from-sky-50 via-blue-50/70 to-transparent dark:from-sky-500/15 dark:via-blue-500/5',
-    icon: 'bg-sky-100 text-sky-700 ring-sky-200 dark:bg-sky-500/20 dark:text-sky-200 dark:ring-sky-500/30',
-    title: 'text-sky-950 dark:text-text',
+    header: 'bg-gradient-to-r from-sky-700 to-blue-600',
+    icon: 'bg-white/15 text-white ring-white/25',
+    title: 'text-white',
   },
   eligibility: {
     card: 'border-teal-200/80 dark:border-teal-500/25',
-    header: 'bg-gradient-to-r from-teal-50 via-cyan-50/70 to-transparent dark:from-teal-500/15 dark:via-cyan-500/5',
-    icon: 'bg-teal-100 text-teal-700 ring-teal-200 dark:bg-teal-500/20 dark:text-teal-200 dark:ring-teal-500/30',
-    title: 'text-teal-950 dark:text-text',
+    header: 'bg-gradient-to-r from-teal-700 to-cyan-600',
+    icon: 'bg-white/15 text-white ring-white/25',
+    title: 'text-white',
   },
   selection: {
     card: 'border-indigo-200/80 dark:border-indigo-500/25',
-    header: 'bg-gradient-to-r from-indigo-50 via-blue-50/70 to-transparent dark:from-indigo-500/15 dark:via-blue-500/5',
-    icon: 'bg-indigo-100 text-indigo-700 ring-indigo-200 dark:bg-indigo-500/20 dark:text-indigo-200 dark:ring-indigo-500/30',
-    title: 'text-indigo-950 dark:text-text',
+    header: 'bg-gradient-to-r from-indigo-700 to-blue-600',
+    icon: 'bg-white/15 text-white ring-white/25',
+    title: 'text-white',
   },
   apply: {
     card: 'border-rose-200/80 dark:border-rose-500/25',
-    header: 'bg-gradient-to-r from-rose-50 via-pink-50/70 to-transparent dark:from-rose-500/15 dark:via-pink-500/5',
-    icon: 'bg-rose-100 text-rose-700 ring-rose-200 dark:bg-rose-500/20 dark:text-rose-200 dark:ring-rose-500/30',
-    title: 'text-rose-950 dark:text-text',
+    header: 'bg-gradient-to-r from-rose-700 to-pink-600',
+    icon: 'bg-white/15 text-white ring-white/25',
+    title: 'text-white',
   },
   faq: {
     card: 'border-fuchsia-200/80 dark:border-fuchsia-500/25',
-    header: 'bg-gradient-to-r from-fuchsia-50 via-pink-50/70 to-transparent dark:from-fuchsia-500/15 dark:via-pink-500/5',
-    icon: 'bg-fuchsia-100 text-fuchsia-700 ring-fuchsia-200 dark:bg-fuchsia-500/20 dark:text-fuchsia-200 dark:ring-fuchsia-500/30',
-    title: 'text-fuchsia-950 dark:text-text',
+    header: 'bg-gradient-to-r from-fuchsia-700 to-pink-600',
+    icon: 'bg-white/15 text-white ring-white/25',
+    title: 'text-white',
   },
 };
 
@@ -103,9 +103,9 @@ export function SectionCard({
       style={order !== undefined ? { order } : undefined}
       className={`surface overflow-hidden border ${style.card} ${className}`}
     >
-      <div className={`flex items-center gap-3 border-b border-border px-4 py-3.5 sm:px-5 ${style.header}`}>
+      <div className={`flex items-center gap-3 px-4 py-3 sm:px-5 ${style.header}`}>
         {icon && (
-          <span className={`grid h-9 w-9 shrink-0 place-items-center rounded-xl ring-1 [&>svg]:h-[18px] [&>svg]:w-[18px] ${style.icon}`}>
+          <span className={`grid h-8 w-8 shrink-0 place-items-center rounded-lg ring-1 [&>svg]:h-[17px] [&>svg]:w-[17px] ${style.icon}`}>
             {icon}
           </span>
         )}
@@ -415,7 +415,7 @@ export function ArticleBody({ body }: { body: string[] }) {
         <h2
           key={`h-${nodes.length}`}
           id={headingId(text)}
-          className="mb-3 mt-9 scroll-mt-28 border-l-4 border-primary-500 bg-gradient-to-r from-primary-50/80 to-transparent py-1.5 pl-3 font-display text-lg font-extrabold tracking-tight text-navy first:mt-0 dark:from-primary-500/10 dark:text-text sm:text-xl"
+          className="mb-3 mt-8 scroll-mt-28 rounded-[4px] bg-gradient-to-r from-primary-700 to-primary-600 px-3.5 py-2 font-display text-base font-extrabold tracking-tight text-white shadow-sm first:mt-0 sm:text-lg"
         >
           {renderInline(text)}
         </h2>,
@@ -424,7 +424,7 @@ export function ArticleBody({ body }: { body: string[] }) {
       flush();
       const text = line.slice(4).trim();
       nodes.push(
-        <h3 key={`h3-${nodes.length}`} id={headingId(text)} className="mb-2 mt-6 flex scroll-mt-28 items-center gap-2 text-base font-extrabold text-text before:h-2 before:w-2 before:rounded-full before:bg-accent-500 before:content-['']">
+        <h3 key={`h3-${nodes.length}`} id={headingId(text)} className="mb-2 mt-6 flex scroll-mt-28 items-center gap-2 text-[15px] font-extrabold text-primary-800 before:h-2 before:w-2 before:rounded-sm before:bg-accent-500 before:content-[''] dark:text-primary-200">
           {renderInline(text)}
         </h3>,
       );
@@ -446,7 +446,7 @@ export function ArticleBody({ body }: { body: string[] }) {
     } else if (line.startsWith('> ')) {
       flush();
       nodes.push(
-        <blockquote key={`q-${nodes.length}`} className="mb-4 rounded-r-card border-l-4 border-accent-400 bg-gradient-to-r from-accent-50 to-transparent px-4 py-3 text-sm italic leading-relaxed text-text-soft dark:from-accent-500/10 sm:text-base">
+        <blockquote key={`q-${nodes.length}`} className="mb-4 rounded-r-[4px] border-l-4 border-accent-500 bg-warning-50/70 px-4 py-3 text-sm font-medium leading-relaxed text-text dark:bg-warning-500/10 sm:text-[15px]">
           {renderInline(line.slice(2))}
         </blockquote>,
       );

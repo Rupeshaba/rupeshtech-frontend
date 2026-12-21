@@ -4,7 +4,6 @@ import Link from 'next/link';
 import {
   Building2,
   MapPin,
-  CalendarDays,
   ArrowLeft,
   AlertTriangle,
   Clock,
@@ -16,7 +15,7 @@ import { ensureContent, getCategory, getPost, getRelated } from '@/lib/content';
 import { getPostStatus, isNewPost } from '@/lib/contentStatus';
 import { articleMetadata, articleJsonLd, breadcrumbJsonLd, faqJsonLd } from '@/lib/seo';
 import { Container, JsonLd } from '@/components/ui';
-import { PageHero } from '@/components/PageHero';
+import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CategoryIcon } from '@/components/CategoryIcon';
 import { FreshBadge, StatusBadge } from '@/components/StatusBadge';
 import { Countdown } from '@/components/Countdown';
@@ -89,77 +88,83 @@ export default async function ArticlePage({
       />
       {post.faqs?.length ? <JsonLd data={faqJsonLd(post.faqs)} /> : null}
 
-      <PageHero
-        breadcrumbs={[
-          { name: cat?.en ?? 'Updates', nameHi: cat?.hi, href: `/${post.category}` },
-          { name: post.title, nameHi: post.titleHi },
-        ]}
-        title={post.title}
-        titleHi={post.titleHi}
-      >
-        <div className="mt-3 flex flex-wrap items-center gap-2">
-          {cat ? (
-            <Link
-              href={`/${cat.slug}`}
-              className="inline-flex items-center gap-1.5 rounded-pill border border-white/20 bg-white/10 px-2.5 py-1 text-[11px] font-bold text-white transition-colors hover:bg-white/20"
-            >
-              <CategoryIcon name={cat.icon} className="h-3.5 w-3.5" aria-hidden="true" />
-              <T en={cat.en} hi={cat.hi} />
-            </Link>
-          ) : null}
-          <StatusBadge badge={post.badge} />
-          {isNew && post.badge !== 'new' ? (
-            <FreshBadge className="border-white/25 bg-white/15 text-white dark:border-white/25 dark:bg-white/15 dark:text-white" />
-          ) : null}
-          {status.expired ? (
-            <span className="inline-flex items-center gap-1 rounded-pill bg-danger-500 px-2.5 py-1 text-[11px] font-bold text-white">
-              <AlertTriangle className="h-3.5 w-3.5" aria-hidden="true" />
-              <T en="Applications Closed" hi="आवेदन बंद" />
-            </span>
-          ) : status.closingSoon ? (
-            <span className="inline-flex items-center gap-1 rounded-pill bg-danger-500 px-2.5 py-1 text-[11px] font-bold text-white shadow-sm">
-              <Clock className="h-3.5 w-3.5" aria-hidden="true" />
-              <T en="Closing Soon" hi="जल्द बंद" />
-            </span>
-          ) : null}
-          {post.lastDate ? <Countdown lastDate={post.lastDate} /> : null}
-        </div>
+      <section className="border-b border-border bg-surface">
+        <Container className="py-4 sm:py-5">
+          <Breadcrumbs
+            items={[
+              { name: cat?.en ?? 'Updates', nameHi: cat?.hi, href: `/${post.category}` },
+              { name: post.title, nameHi: post.titleHi },
+            ]}
+          />
+          <header className="mx-auto mt-3 max-w-4xl text-center">
+            <div className="flex flex-wrap items-center justify-center gap-2">
+              {cat ? (
+                <Link
+                  href={`/${cat.slug}`}
+                  style={{ backgroundColor: cat.color }}
+                  className="inline-flex items-center gap-1.5 rounded-[4px] px-2.5 py-1 text-[11px] font-extrabold uppercase tracking-wide text-white shadow-sm ring-1 ring-black/10"
+                >
+                  <CategoryIcon name={cat.icon} className="h-3.5 w-3.5" aria-hidden="true" />
+                  <T en={cat.en} hi={cat.hi} />
+                </Link>
+              ) : null}
+              <StatusBadge badge={post.badge} />
+              {isNew && post.badge !== 'new' ? <FreshBadge /> : null}
+              {status.expired ? (
+                <span className="inline-flex items-center gap-1 rounded-pill bg-danger-600 px-2.5 py-1 text-[11px] font-extrabold uppercase tracking-wide text-white">
+                  <AlertTriangle className="h-3.5 w-3.5" aria-hidden="true" />
+                  <T en="Applications Closed" hi="आवेदन बंद" />
+                </span>
+              ) : status.closingSoon ? (
+                <span className="inline-flex items-center gap-1 rounded-pill bg-danger-600 px-2.5 py-1 text-[11px] font-extrabold uppercase tracking-wide text-white shadow-sm">
+                  <Clock className="h-3.5 w-3.5" aria-hidden="true" />
+                  <T en="Closing Soon" hi="जल्द बंद" />
+                </span>
+              ) : null}
+              {post.lastDate ? <Countdown lastDate={post.lastDate} /> : null}
+            </div>
 
-        <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-white/80">
-          {post.organization ? (
-            <span className="inline-flex items-center gap-1.5">
-              <Building2 className="h-3.5 w-3.5" aria-hidden="true" /> {post.organization}
-            </span>
-          ) : null}
-          {post.state ? (
-            <span className="inline-flex items-center gap-1.5">
-              <MapPin className="h-3.5 w-3.5" aria-hidden="true" /> {post.state}
-            </span>
-          ) : null}
-          <span className="inline-flex items-center gap-1.5">
-            <CalendarDays className="h-3.5 w-3.5" aria-hidden="true" />{' '}
-            <T en="Published" hi="प्रकाशित" /> {formatDate(post.publishedAt)}
-          </span>
-          {post.updatedAt ? (
-            <span className="inline-flex items-center gap-1.5">
-              <T en="Updated" hi="अपडेटेड" /> {formatDate(post.updatedAt)}
-            </span>
-          ) : null}
-          {post.verifiedAt ? (
-            <span className="inline-flex items-center gap-1.5">
-              <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
-              <T en="Verified on" hi="सत्यापित तिथि" /> {formatDate(post.verifiedAt)}
-            </span>
-          ) : null}
-        </div>
+            <h1 className="mx-auto mt-3 max-w-4xl font-display text-[1.4rem] font-extrabold leading-[1.25] tracking-tight text-primary-800 dark:text-primary-100 sm:text-[1.8rem] lg:text-[2.05rem]">
+              <T en={post.title} hi={post.titleHi} />
+            </h1>
 
-        <div className="mt-4">
-          <ArticleShare path={path} title={post.title} />
-        </div>
-      </PageHero>
+            <p className="mt-2 text-[13px] font-extrabold text-danger-600 dark:text-danger-300 sm:text-sm">
+              <T en="Post Date:" hi="पोस्ट तिथि:" /> {formatDate(post.publishedAt)}
+              {post.updatedAt ? (
+                <span className="ml-2 font-semibold text-muted">
+                  | <T en="Updated:" hi="अपडेट:" /> {formatDate(post.updatedAt)}
+                </span>
+              ) : null}
+            </p>
 
-      <Container className="py-6 sm:py-8">
-        <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_320px]">
+            <div className="mt-2.5 flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 text-[11.5px] font-medium text-muted sm:text-xs">
+              {post.organization ? (
+                <span className="inline-flex items-center gap-1.5">
+                  <Building2 className="h-3.5 w-3.5" aria-hidden="true" /> {post.organization}
+                </span>
+              ) : null}
+              {post.state ? (
+                <span className="inline-flex items-center gap-1.5">
+                  <MapPin className="h-3.5 w-3.5" aria-hidden="true" /> {post.state}
+                </span>
+              ) : null}
+              {post.verifiedAt ? (
+                <span className="inline-flex items-center gap-1.5 text-success-700 dark:text-success-300">
+                  <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
+                  <T en="Verified on" hi="सत्यापित तिथि" /> {formatDate(post.verifiedAt)}
+                </span>
+              ) : null}
+            </div>
+
+            <div className="mt-3 flex justify-center">
+              <ArticleShare path={path} title={post.title} />
+            </div>
+          </header>
+        </Container>
+      </section>
+
+      <Container className="py-5 sm:py-7">
+        <div className="grid gap-7 lg:grid-cols-[minmax(0,1fr)_320px]">
           <article className="min-w-0 pb-10 lg:pb-0">
             {status.expired ? (
               <div
@@ -231,9 +236,11 @@ export default async function ArticlePage({
             ) : null}
 
             {post.excerpt ? (
-              <p className="mb-6 border-l-4 border-primary-500 pl-4 text-base font-medium leading-relaxed text-text sm:text-lg">
-                <T en={post.excerpt} hi={post.excerptHi} />
-              </p>
+              <div className="mb-6 rounded-[6px] border border-warning-200/70 border-l-4 border-l-danger-500 bg-warning-50/70 px-4 py-3.5 dark:border-warning-500/20 dark:border-l-danger-400 dark:bg-warning-500/10">
+                <p className="text-[14px] font-bold leading-relaxed text-text sm:text-[15px]">
+                  <T en={post.excerpt} hi={post.excerptHi} />
+                </p>
+              </div>
             ) : null}
 
             {post.body?.length ? (
@@ -372,7 +379,7 @@ export default async function ArticlePage({
             </div>
           </article>
 
-          <aside className="space-y-5 lg:sticky lg:top-24 lg:self-start">
+          <aside className="space-y-5 lg:sticky lg:top-28 lg:self-start">
             {headings.length > 0 ? (
               <div className="surface pointer-events-auto hidden p-4 lg:block">
                 <TocList headings={headings} />
