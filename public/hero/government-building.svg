@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" fill="none" role="img" aria-label="Illustration of a government building with the Indian tricolour">
+  <defs>
+    <linearGradient id="bld-main" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#bfd5ff"/>
+    </linearGradient>
+    <linearGradient id="bld-soft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#dbe8ff" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="bld-shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8f1ff" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#9dbcf7" stop-opacity="0.45"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#93c5fd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="flag-saffron" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#ff9933"/>
+      <stop offset="100%" stop-color="#ffb866"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ambient geometry -->
+  <circle cx="292" cy="212" r="206" fill="url(#halo)"/>
+  <circle cx="292" cy="212" r="164" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+  <circle cx="292" cy="212" r="124" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1.5" stroke-dasharray="3 9"/>
+  <g stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5" stroke-linecap="round">
+    <path d="M292 16v30M292 378v34M84 212h30M470 212h30"/>
+    <path d="M144 64l20 20M420 340l20 20M440 64l-20 20M164 340l-20 20"/>
+  </g>
+
+  <!-- Base steps -->
+  <rect x="86" y="386" width="388" height="16" rx="6" fill="#ffffff" fill-opacity="0.22"/>
+  <rect x="108" y="368" width="344" height="20" rx="5" fill="#ffffff" fill-opacity="0.3"/>
+  <rect x="130" y="350" width="300" height="20" rx="4" fill="url(#bld-soft)"/>
+
+  <!-- Side wings -->
+  <g>
+    <rect x="120" y="250" width="100" height="100" rx="5" fill="url(#bld-shade)"/>
+    <rect x="362" y="250" width="100" height="100" rx="5" fill="url(#bld-shade)"/>
+    <g fill="#1237a8" fill-opacity="0.35">
+      <rect x="134" y="266" width="14" height="24" rx="3"/><rect x="160" y="266" width="14" height="24" rx="3"/><rect x="186" y="266" width="14" height="24" rx="3"/>
+      <rect x="134" y="304" width="14" height="24" rx="3"/><rect x="160" y="304" width="14" height="24" rx="3"/><rect x="186" y="304" width="14" height="24" rx="3"/>
+      <rect x="376" y="266" width="14" height="24" rx="3"/><rect x="402" y="266" width="14" height="24" rx="3"/><rect x="428" y="266" width="14" height="24" rx="3"/>
+      <rect x="376" y="304" width="14" height="24" rx="3"/><rect x="402" y="304" width="14" height="24" rx="3"/><rect x="428" y="304" width="14" height="24" rx="3"/>
+    </g>
+    <rect x="114" y="240" width="112" height="12" rx="4" fill="url(#bld-soft)"/>
+    <rect x="356" y="240" width="112" height="12" rx="4" fill="url(#bld-soft)"/>
+  </g>
+
+  <!-- Central portico: colonnade -->
+  <g fill="url(#bld-main)">
+    <rect x="226" y="258" width="14" height="92" rx="3"/>
+    <rect x="252" y="258" width="14" height="92" rx="3"/>
+    <rect x="278" y="258" width="14" height="92" rx="3"/>
+    <rect x="304" y="258" width="14" height="92" rx="3"/>
+    <rect x="330" y="258" width="14" height="92" rx="3"/>
+    <rect x="356" y="258" width="14" height="92" rx="3"/>
+  </g>
+  <g fill="#1237a8" fill-opacity="0.18">
+    <rect x="240" y="262" width="12" height="84"/>
+    <rect x="266" y="262" width="12" height="84"/>
+    <rect x="292" y="262" width="12" height="84"/>
+    <rect x="318" y="262" width="12" height="84"/>
+    <rect x="344" y="262" width="12" height="84"/>
+  </g>
+  <rect x="216" y="248" width="164" height="14" rx="4" fill="url(#bld-main)"/>
+
+  <!-- Pediment -->
+  <path d="M220 248L298 200l78 48H220Z" fill="url(#bld-soft)"/>
+  <path d="M250 236L298 207l48 29h-96Z" fill="#1237a8" fill-opacity="0.22"/>
+  <!-- Chakra motif -->
+  <g transform="translate(298 226)">
+    <circle r="12" stroke="#163a8f" stroke-opacity="0.6" stroke-width="2"/>
+    <circle r="3" fill="#163a8f" fill-opacity="0.6"/>
+    <g stroke="#163a8f" stroke-opacity="0.5" stroke-width="1.4">
+      <path d="M0-11V11M-11 0H11M-7.8-7.8L7.8 7.8M-7.8 7.8L7.8-7.8"/>
+    </g>
+  </g>
+
+  <!-- Dome -->
+  <path d="M244 200c0-40 24-64 54-64s54 24 54 64H244Z" fill="url(#bld-main)"/>
+  <path d="M266 200c0-26 14-44 32-48-20 10-26 28-26 48h-6Z" fill="#ffffff" fill-opacity="0.55"/>
+  <g stroke="#1237a8" stroke-opacity="0.16" stroke-width="1.8">
+    <path d="M298 136v64M276 142c-6 16-8 36-6 58M320 142c6 16 8 36 6 58"/>
+  </g>
+  <rect x="288" y="126" width="20" height="14" rx="4" fill="#e4eeff"/>
+  <path d="M298 96v26" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="298" cy="92" r="6" fill="#facc15"/>
+  <path d="M298 82l2.4 5.6 5.6 2.4-5.6 2.4L298 98l-2.4-5.6L290 90l5.6-2.4L298 82Z" fill="#facc15" fill-opacity="0.85"/>
+
+  <!-- Flag pole + tricolour -->
+  <rect x="468" y="132" width="4" height="232" rx="2" fill="#e6efff"/>
+  <circle cx="470" cy="128" r="6" fill="#facc15"/>
+  <path d="M472 140c26 2 44-8 62 2v58c-18-10-36 0-62-2v-58Z" fill="url(#flag-saffron)"/>
+  <path d="M472 159.3c26 2 44-8 62 2v19.4c-18-10-36 0-62-2v-19.4Z" fill="#ffffff"/>
+  <path d="M472 178.7c26 2 44-8 62 2V200c-18-10-36 0-62-2v-19.3Z" fill="#138808"/>
+  <g transform="translate(503 169)">
+    <circle r="8" stroke="#1e3a8a" stroke-width="2"/>
+    <circle r="2" fill="#1e3a8a"/>
+    <path d="M0-8V8M-8 0H8" stroke="#1e3a8a" stroke-width="1"/>
+  </g>
+
+  <!-- Open book marker at base -->
+  <g transform="translate(298 352)">
+    <path d="M-46 0c16-8 32-8 46 2 14-10 30-10 46-2v22c-16-8-32-8-46 2-14-10-30-10-46-2V0Z" fill="#ffffff" fill-opacity="0.9"/>
+    <path d="M0 2v22" stroke="#1237a8" stroke-opacity="0.35" stroke-width="2"/>
+    <path d="M-34 8c10-4 20-4 28 2M-34 15c10-4 20-4 28 2M34 8c-10-4-20-4-28 2M34 15c-10-4-20-4-28 2" stroke="#1237a8" stroke-opacity="0.3" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Sparkles -->
+  <g fill="#facc15">
+    <path d="M150 158l3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" fill-opacity="0.9"/>
+    <path d="M420 108l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5Z" fill-opacity="0.75"/>
+  </g>
+  <g fill="#ffffff" fill-opacity="0.6">
+    <circle cx="132" cy="230" r="3"/>
+    <circle cx="442" cy="240" r="2.5"/>
+    <circle cx="206" cy="98" r="2.5"/>
+  </g>
+</svg>

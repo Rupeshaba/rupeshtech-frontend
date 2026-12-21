@@ -1,0 +1,2118 @@
+{
+  "site": {
+    "name": "RupeshTech",
+    "domain": "rupeshtech.in",
+    "url": "https://rupeshtech.in",
+    "tagline": "Sarkari Jobs, Results, Admit Cards & Free Tools",
+    "taglineHi": "सरकारी नौकरी, रिजल्ट, एडमिट कार्ड और फ्री टूल्स",
+    "description": "RupeshTech (rupeshtech.in) — India ki trusted website for latest sarkari jobs, results, admit cards, answer keys, admission, syllabus, scholarship, sarkari yojana plus free PDF, image and form-filling tools.",
+    "descriptionHi": "RupeshTech (rupeshtech.in) — भारत की भरोसेमंद वेबसाइट: लेटेस्ट सरकारी नौकरी, रिजल्ट, एडमिट कार्ड, आंसर की, एडमिशन, सिलेबस, स्कॉलरशिप, सरकारी योजना और फ्री PDF/इमेज टूल्स।",
+    "email": "contact@rupeshtech.in",
+    "whatsappChannel": "https://whatsapp.com/channel/",
+    "telegram": "https://t.me/",
+    "youtube": "https://youtube.com/",
+    "instagram": "https://instagram.com/",
+    "facebook": "https://facebook.com/",
+    "twitter": "https://x.com/"
+  },
+  "categories": [
+    {
+      "en": "Latest Jobs",
+      "hi": "लेटेस्ट जॉब्स",
+      "icon": "briefcase",
+      "slug": "latest-jobs",
+      "color": "#2148e8",
+      "descriptionEn": "Latest government job notifications and online forms across India.",
+      "descriptionHi": "भारत भर की नई सरकारी नौकरियों की सूचना और ऑनलाइन फॉर्म।"
+    },
+    {
+      "en": "Result",
+      "hi": "रिजल्ट",
+      "icon": "award",
+      "slug": "result",
+      "color": "#16a34a",
+      "descriptionEn": "Latest exam results, merit lists and scorecards.",
+      "descriptionHi": "लेटेस्ट परीक्षा परिणाम, मेरिट लिस्ट और स्कोरकार्ड।"
+    },
+    {
+      "en": "Admit Card",
+      "hi": "एडमिट कार्ड",
+      "icon": "ticket",
+      "slug": "admit-card",
+      "color": "#ea580c",
+      "descriptionEn": "Download hall tickets, exam city slips and admit cards.",
+      "descriptionHi": "हॉल टिकट, एग्जाम सिटी स्लिप और एडमिट कार्ड डाउनलोड करें।"
+    },
+    {
+      "en": "Answer Key",
+      "hi": "आंसर की",
+      "icon": "key",
+      "slug": "answer-key",
+      "color": "#9333ea",
+      "descriptionEn": "Official answer keys, response sheets and objection links.",
+      "descriptionHi": "आधिकारिक आंसर की, रिस्पॉन्स शीट और ऑब्जेक्शन लिंक।"
+    },
+    {
+      "en": "Admission",
+      "hi": "एडमिशन",
+      "icon": "graduation",
+      "slug": "admission",
+      "color": "#0d9488",
+      "descriptionEn": "College and course admission forms, counselling and merit lists.",
+      "descriptionHi": "कॉलेज व कोर्स एडमिशन फॉर्म, काउंसलिंग और मेरिट लिस्ट।"
+    },
+    {
+      "en": "Syllabus",
+      "hi": "सिलेबस",
+      "icon": "book",
+      "slug": "syllabus",
+      "color": "#4f46e5",
+      "descriptionEn": "Exam syllabus, patterns and preparation resources.",
+      "descriptionHi": "परीक्षा सिलेबस, पैटर्न और तैयारी के संसाधन।"
+    },
+    {
+      "en": "Scholarship",
+      "hi": "स्कॉलरशिप",
+      "icon": "wallet",
+      "slug": "scholarship",
+      "color": "#ca8a04",
+      "descriptionEn": "Government and private scholarships with online apply links.",
+      "descriptionHi": "सरकारी और प्राइवेट स्कॉलरशिप, ऑनलाइन आवेदन लिंक के साथ।"
+    },
+    {
+      "en": "Sarkari Yojana",
+      "hi": "सरकारी योजना",
+      "icon": "landmark",
+      "slug": "sarkari-yojana",
+      "color": "#dc2626",
+      "descriptionEn": "Central and state government schemes and benefits.",
+      "descriptionHi": "केंद्र और राज्य सरकार की योजनाएं और लाभ।"
+    },
+    {
+      "en": "University",
+      "hi": "यूनिवर्सिटी",
+      "icon": "building",
+      "slug": "university",
+      "color": "#0891b2",
+      "descriptionEn": "University exams, admit cards, results and updates.",
+      "descriptionHi": "यूनिवर्सिटी परीक्षा, एडमिट कार्ड, रिजल्ट और अपडेट।"
+    },
+    {
+      "en": "Documents",
+      "hi": "डॉक्यूमेंट्स",
+      "icon": "file",
+      "slug": "documents",
+      "color": "#475569",
+      "descriptionEn": "Aadhaar, PAN, Voter ID, certificates and online services.",
+      "descriptionHi": "आधार, पैन, वोटर आईडी, सर्टिफिकेट और ऑनलाइन सेवाएं।"
+    },
+    {
+      "en": "Career",
+      "hi": "करियर",
+      "icon": "compass",
+      "slug": "career",
+      "color": "#db2777",
+      "descriptionEn": "Career guidance, skills and job preparation tips.",
+      "descriptionHi": "करियर मार्गदर्शन, स्किल्स और नौकरी की तैयारी के टिप्स।"
+    },
+    {
+      "en": "Current Affairs",
+      "hi": "करेंट अफेयर्स",
+      "icon": "newspaper",
+      "slug": "current-affairs",
+      "color": "#059669",
+      "descriptionEn": "Daily current affairs and exam-oriented news.",
+      "descriptionHi": "डेली करेंट अफेयर्स और परीक्षा-उपयोगी समाचार।"
+    }
+  ],
+  "tools": [
+    {
+      "icon": "layers",
+      "name": "Merge PDF",
+      "slug": "merge-pdf",
+      "nameHi": "PDF मर्ज करें",
+      "category": "pdf",
+      "keywords": [
+        "combine pdf",
+        "join pdf"
+      ],
+      "available": true,
+      "description": "Combine multiple PDF files into a single PDF in the order you want.",
+      "descriptionHi": "कई PDF फाइलों को अपनी पसंद के क्रम में एक PDF में जोड़ें।"
+    },
+    {
+      "icon": "scissors",
+      "name": "Split / Extract PDF",
+      "slug": "split-pdf",
+      "nameHi": "PDF स्प्लिट / पेज निकालें",
+      "popular": true,
+      "category": "pdf",
+      "available": true,
+      "description": "Extract a page range from a PDF into a new file.",
+      "descriptionHi": "PDF से पेज रेंज निकालकर नई फाइल बनाएं।"
+    },
+    {
+      "icon": "rotate",
+      "name": "Rotate PDF",
+      "slug": "rotate-pdf",
+      "nameHi": "PDF घुमाएं",
+      "category": "pdf",
+      "available": true,
+      "description": "Rotate pages of a PDF by 90, 180 or 270 degrees.",
+      "descriptionHi": "PDF के पेज 90, 180 या 270 डिग्री घुमाएं।"
+    },
+    {
+      "icon": "trash",
+      "name": "Remove Pages",
+      "slug": "remove-pages",
+      "nameHi": "पेज हटाएं",
+      "category": "pdf",
+      "available": true,
+      "description": "Delete unwanted pages from a PDF file.",
+      "descriptionHi": "PDF फाइल से अनचाहे पेज हटाएं।"
+    },
+    {
+      "icon": "hash",
+      "name": "Add Page Numbers",
+      "slug": "add-page-numbers",
+      "nameHi": "पेज नंबर जोड़ें",
+      "category": "pdf",
+      "available": true,
+      "description": "Insert page numbers into your PDF at any position.",
+      "descriptionHi": "PDF में किसी भी स्थान पर पेज नंबर जोड़ें।"
+    },
+    {
+      "icon": "stamp",
+      "name": "Watermark PDF",
+      "slug": "watermark-pdf",
+      "nameHi": "PDF वॉटरमार्क",
+      "category": "pdf",
+      "available": true,
+      "description": "Add text watermark over PDF pages with custom opacity and rotation.",
+      "descriptionHi": "कस्टम ओपेसिटी और रोटेशन के साथ PDF पेजों पर टेक्स्ट वॉटरमार्क लगाएं।"
+    },
+    {
+      "icon": "imagePlus",
+      "name": "JPG to PDF",
+      "slug": "jpg-to-pdf",
+      "nameHi": "JPG से PDF",
+      "popular": true,
+      "category": "pdf",
+      "available": true,
+      "description": "Convert JPG, PNG and WEBP images into a single PDF document.",
+      "descriptionHi": "JPG, PNG और WEBP इमेज को एक PDF डॉक्यूमेंट में बदलें।"
+    },
+    {
+      "icon": "fileImage",
+      "name": "PDF to JPG",
+      "slug": "pdf-to-jpg",
+      "nameHi": "PDF से JPG",
+      "popular": true,
+      "category": "pdf",
+      "available": true,
+      "description": "Convert PDF pages into high-quality JPG images (download as ZIP).",
+      "descriptionHi": "PDF पेजों को हाई-क्वालिटी JPG इमेज में बदलें (ZIP डाउनलोड)।"
+    },
+    {
+      "icon": "minimize",
+      "name": "Compress PDF",
+      "slug": "compress-pdf",
+      "nameHi": "PDF कंप्रेस",
+      "category": "pdf",
+      "available": false,
+      "description": "Reduce PDF file size while keeping good quality. (Coming soon)",
+      "descriptionHi": "अच्छी क्वालिटी बनाए रखते हुए PDF साइज कम करें। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "lock",
+      "name": "Protect PDF",
+      "slug": "protect-pdf",
+      "nameHi": "PDF प्रोटेक्ट",
+      "category": "pdf",
+      "available": false,
+      "description": "Add a password to your PDF. (Coming soon)",
+      "descriptionHi": "अपनी PDF में पासवर्ड जोड़ें। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "unlock",
+      "name": "Unlock PDF",
+      "slug": "unlock-pdf",
+      "nameHi": "PDF अनलॉक",
+      "category": "pdf",
+      "available": false,
+      "description": "Remove password protection from your PDF. (Coming soon)",
+      "descriptionHi": "PDF से पासवर्ड प्रोटेक्शन हटाएं। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "pen",
+      "name": "Edit PDF",
+      "slug": "edit-pdf",
+      "nameHi": "PDF एडिट",
+      "category": "pdf",
+      "available": false,
+      "description": "Add text, images and annotations to PDF. (Coming soon)",
+      "descriptionHi": "PDF में टेक्स्ट, इमेज और एनोटेशन जोड़ें। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "signature",
+      "name": "Sign PDF",
+      "slug": "sign-pdf",
+      "nameHi": "PDF साइन",
+      "category": "pdf",
+      "available": false,
+      "description": "Add your signature to PDF documents. (Coming soon)",
+      "descriptionHi": "PDF डॉक्यूमेंट पर अपना सिग्नेचर जोड़ें। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "crop",
+      "name": "Crop PDF",
+      "slug": "crop-pdf",
+      "nameHi": "PDF क्रॉप",
+      "category": "pdf",
+      "available": false,
+      "description": "Crop margins of PDF pages. (Coming soon)",
+      "descriptionHi": "PDF पेजों के मार्जिन क्रॉप करें। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "layout",
+      "name": "Organize PDF",
+      "slug": "organize-pdf",
+      "nameHi": "PDF ऑर्गनाइज़",
+      "category": "pdf",
+      "available": false,
+      "description": "Reorder, delete or add PDF pages visually. (Coming soon)",
+      "descriptionHi": "PDF पेजों को आसानी से क्रम में लगाएं या हटाएं। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "fileDown",
+      "name": "PDF to Word",
+      "slug": "pdf-to-word",
+      "nameHi": "PDF से Word",
+      "category": "pdf",
+      "available": false,
+      "description": "Convert PDF to editable Word document. (Coming soon)",
+      "descriptionHi": "PDF को एडिटेबल Word डॉक्यूमेंट में बदलें। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "spreadsheet",
+      "name": "PDF to Excel",
+      "slug": "pdf-to-excel",
+      "nameHi": "PDF से Excel",
+      "category": "pdf",
+      "available": false,
+      "description": "Extract tables from PDF into Excel sheets. (Coming soon)",
+      "descriptionHi": "PDF से टेबल निकालकर Excel शीट में बदलें। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "spreadsheet",
+      "name": "Excel to PDF",
+      "slug": "excel-to-pdf",
+      "nameHi": "Excel से PDF",
+      "category": "pdf",
+      "available": false,
+      "description": "Convert Excel sheets into PDF. (Coming soon)",
+      "descriptionHi": "Excel शीट को PDF में बदलें। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "presentation",
+      "name": "PDF to PowerPoint",
+      "slug": "pdf-to-powerpoint",
+      "nameHi": "PDF से PowerPoint",
+      "category": "pdf",
+      "available": false,
+      "description": "Turn PDF into editable PPT slides. (Coming soon)",
+      "descriptionHi": "PDF को एडिटेबल PPT स्लाइड्स में बदलें। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "presentation",
+      "name": "PowerPoint to PDF",
+      "slug": "powerpoint-to-pdf",
+      "nameHi": "PowerPoint से PDF",
+      "category": "pdf",
+      "available": false,
+      "description": "Convert PPT/PPTX slideshows into PDF. (Coming soon)",
+      "descriptionHi": "PPT/PPTX स्लाइड्स को PDF में बदलें। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "globe",
+      "name": "HTML to PDF",
+      "slug": "html-to-pdf",
+      "nameHi": "HTML से PDF",
+      "category": "pdf",
+      "available": false,
+      "description": "Convert any webpage URL into PDF. (Coming soon)",
+      "descriptionHi": "किसी भी वेबपेज URL को PDF में बदलें। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "repair",
+      "name": "Repair PDF",
+      "slug": "repair-pdf",
+      "nameHi": "PDF रिपेयर",
+      "category": "pdf",
+      "available": false,
+      "description": "Recover data from damaged or corrupt PDF files. (Coming soon)",
+      "descriptionHi": "खराब PDF फाइल से डेटा रिकवर करें। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "compare",
+      "name": "Compare PDF",
+      "slug": "compare-pdf",
+      "nameHi": "PDF तुलना",
+      "category": "pdf",
+      "available": false,
+      "description": "Compare two PDFs side-by-side and spot changes. (Coming soon)",
+      "descriptionHi": "दो PDF की तुलना करें और बदलाव देखें। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "eraser",
+      "name": "Redact PDF",
+      "slug": "redact-pdf",
+      "nameHi": "PDF रिडैक्ट",
+      "category": "pdf",
+      "available": false,
+      "description": "Permanently remove sensitive information from PDF. (Coming soon)",
+      "descriptionHi": "PDF से संवेदनशील जानकारी स्थायी रूप से हटाएं। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "archive",
+      "name": "PDF to PDF/A",
+      "slug": "pdf-to-pdfa",
+      "nameHi": "PDF से PDF/A",
+      "category": "pdf",
+      "available": false,
+      "description": "Convert PDF to ISO-standard PDF/A for long-term archiving. (Coming soon)",
+      "descriptionHi": "लंबे समय तक सुरक्षित रखने के लिए PDF को PDF/A में बदलें। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "scan",
+      "name": "OCR PDF",
+      "slug": "ocr-pdf",
+      "nameHi": "OCR PDF",
+      "category": "pdf",
+      "available": false,
+      "description": "Make scanned PDFs searchable (Hindi + English). (Coming soon)",
+      "descriptionHi": "स्कैन PDF को सर्च करने योग्य बनाएं (हिंदी + अंग्रेज़ी)। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "sparkles",
+      "name": "AI Summarize PDF",
+      "slug": "ai-summarize-pdf",
+      "nameHi": "AI PDF सारांश",
+      "category": "pdf",
+      "available": false,
+      "description": "Generate quick summaries from long PDF documents with AI. (Coming soon)",
+      "descriptionHi": "लंबे PDF डॉक्यूमेंट का AI से तुरंत सारांश पाएं। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "languages",
+      "name": "Translate PDF",
+      "slug": "translate-pdf",
+      "nameHi": "PDF अनुवाद",
+      "category": "pdf",
+      "available": false,
+      "description": "Translate PDF files with AI while keeping layout intact. (Coming soon)",
+      "descriptionHi": "लेआउट बनाए रखते हुए PDF का AI से अनुवाद करें। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "filecode",
+      "name": "PDF to Markdown",
+      "slug": "pdf-to-markdown",
+      "nameHi": "PDF से Markdown",
+      "category": "pdf",
+      "available": false,
+      "description": "Convert PDF into clean Markdown for notes and docs. (Coming soon)",
+      "descriptionHi": "PDF को साफ Markdown फॉर्मेट में बदलें। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "resize",
+      "name": "Resize Image",
+      "slug": "resize-image",
+      "nameHi": "इमेज रीसाइज़",
+      "popular": true,
+      "category": "image",
+      "available": true,
+      "description": "Resize images by pixels while keeping aspect ratio.",
+      "descriptionHi": "पिक्सल में इमेज रीसाइज़ करें, आस्पेक्ट रेशियो बनाए रखें।"
+    },
+    {
+      "icon": "minimize",
+      "name": "Compress Image",
+      "slug": "compress-image",
+      "nameHi": "इमेज कंप्रेस",
+      "popular": true,
+      "category": "image",
+      "available": true,
+      "description": "Compress JPG, PNG and WEBP images to a target size.",
+      "descriptionHi": "JPG, PNG और WEBP इमेज को टारगेट साइज तक कंप्रेस करें।"
+    },
+    {
+      "icon": "crop",
+      "name": "Crop Image",
+      "slug": "crop-image",
+      "nameHi": "इमेज क्रॉप",
+      "category": "image",
+      "available": true,
+      "description": "Crop images to a custom area or fixed aspect ratio.",
+      "descriptionHi": "इमेज को कस्टम एरिया या फिक्स आस्पेक्ट रेशियो में क्रॉप करें।"
+    },
+    {
+      "icon": "repeat",
+      "name": "Convert Image",
+      "slug": "convert-image",
+      "nameHi": "इमेज कन्वर्ट",
+      "category": "image",
+      "available": true,
+      "description": "Convert images between JPG, PNG and WEBP formats.",
+      "descriptionHi": "इमेज को JPG, PNG और WEBP फॉर्मेट के बीच बदलें।"
+    },
+    {
+      "icon": "rotate",
+      "name": "Rotate Image",
+      "slug": "rotate-image",
+      "nameHi": "इमेज घुमाएं",
+      "category": "image",
+      "available": true,
+      "description": "Rotate images by 90, 180 or 270 degrees and flip them.",
+      "descriptionHi": "इमेज को 90, 180 या 270 डिग्री घुमाएं और फ्लिप करें।"
+    },
+    {
+      "icon": "stamp",
+      "name": "Watermark Image",
+      "slug": "watermark-image",
+      "nameHi": "इमेज वॉटरमार्क",
+      "category": "image",
+      "available": true,
+      "description": "Add text watermarks to photos with custom position and opacity.",
+      "descriptionHi": "कस्टम पोजीशन और ओपेसिटी के साथ फोटो पर टेक्स्ट वॉटरमार्क लगाएं।"
+    },
+    {
+      "icon": "smile",
+      "name": "Meme Generator",
+      "slug": "meme-generator",
+      "nameHi": "मीम जेनरेटर",
+      "category": "image",
+      "available": true,
+      "description": "Create memes with top and bottom text on any image.",
+      "descriptionHi": "किसी भी फोटो पर ऊपर-नीचे टेक्स्ट लगाकर मीम बनाएं।"
+    },
+    {
+      "icon": "sliders",
+      "name": "Photo Editor",
+      "slug": "photo-editor",
+      "nameHi": "फोटो एडिटर",
+      "category": "image",
+      "available": true,
+      "description": "Adjust brightness, contrast, saturation, grayscale, sepia and blur.",
+      "descriptionHi": "ब्राइटनेस, कॉन्ट्रास्ट, सैचुरेशन, ग्रेस्केल, सेपिया और ब्लर एडजस्ट करें।"
+    },
+    {
+      "icon": "wand",
+      "name": "Remove Background",
+      "slug": "remove-background",
+      "nameHi": "बैकग्राउंड हटाएं",
+      "category": "image",
+      "available": false,
+      "description": "Remove image backgrounds automatically with AI. (Coming soon)",
+      "descriptionHi": "AI से इमेज बैकग्राउंड अपने आप हटाएं। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "maximize",
+      "name": "Upscale Image",
+      "slug": "upscale-image",
+      "nameHi": "इमेज अपस्केल",
+      "category": "image",
+      "available": false,
+      "description": "Increase image resolution without quality loss. (Coming soon)",
+      "descriptionHi": "क्वालिटी खोए बिना इमेज रेजोल्यूशन बढ़ाएं। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "eyeoff",
+      "name": "Blur Face",
+      "slug": "blur-face",
+      "nameHi": "चेहरा ब्लर करें",
+      "category": "image",
+      "available": false,
+      "description": "Blur faces or private details in photos. (Coming soon)",
+      "descriptionHi": "फोटो में चेहरा या निजी जानकारी ब्लर करें। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "globe",
+      "name": "HTML to Image",
+      "slug": "html-to-image",
+      "nameHi": "HTML से इमेज",
+      "category": "image",
+      "available": false,
+      "description": "Convert a webpage URL into JPG or PNG image. (Coming soon)",
+      "descriptionHi": "वेबपेज URL को JPG या PNG इमेज में बदलें। (जल्द आ रहा है)"
+    },
+    {
+      "icon": "idcard",
+      "name": "Sarkari Image Resizer",
+      "slug": "image-resizer",
+      "nameHi": "सरकारी इमेज रीसाइज़र",
+      "popular": true,
+      "category": "sarkari",
+      "available": true,
+      "description": "Resize photos and signatures to exact form size (KB + pixels) for SSC, UPSC, Railway and Police forms.",
+      "descriptionHi": "SSC, UPSC, रेलवे और पुलिस फॉर्म के लिए फोटो और सिग्नेचर को सही साइज (KB + पिक्सल) में करें।"
+    },
+    {
+      "icon": "signature",
+      "name": "Photo + Signature Joiner",
+      "slug": "photo-signature-joiner",
+      "nameHi": "फोटो + सिग्नेचर जॉइनर",
+      "popular": true,
+      "category": "sarkari",
+      "available": true,
+      "description": "Combine your photo and signature into one image for online forms.",
+      "descriptionHi": "ऑनलाइन फॉर्म के लिए फोटो और सिग्नेचर को एक इमेज में जोड़ें।"
+    },
+    {
+      "icon": "userPen",
+      "name": "Name & Date on Photo",
+      "slug": "name-date-on-photo",
+      "nameHi": "फोटो पर नाम और तारीख",
+      "category": "sarkari",
+      "available": true,
+      "description": "Add your name and date on a photo for exam and form requirements.",
+      "descriptionHi": "परीक्षा और फॉर्म की जरूरत के लिए फोटो पर नाम और तारीख जोड़ें।"
+    },
+    {
+      "icon": "calendar",
+      "name": "Age Calculator",
+      "slug": "age-calculator",
+      "nameHi": "एज कैलकुलेटर",
+      "popular": true,
+      "category": "sarkari",
+      "available": true,
+      "description": "Calculate your exact age in years, months and days as on any date.",
+      "descriptionHi": "किसी भी तारीख को अपनी सही उम्र साल, महीने और दिन में जानें।"
+    },
+    {
+      "icon": "keyboard",
+      "name": "Typing Test",
+      "slug": "typing-test",
+      "nameHi": "टाइपिंग टेस्ट",
+      "popular": true,
+      "category": "sarkari",
+      "available": true,
+      "description": "Practice Hindi and English typing and check WPM and accuracy.",
+      "descriptionHi": "हिंदी और अंग्रेज़ी टाइपिंग प्रैक्टिस करें, WPM और एक्यूरेसी देखें।"
+    },
+    {
+      "icon": "percent",
+      "name": "Percentage Calculator",
+      "slug": "percentage-calculator",
+      "nameHi": "परसेंटेज कैलकुलेटर",
+      "category": "sarkari",
+      "available": true,
+      "description": "Calculate marks percentage, percent of a number and percentage change.",
+      "descriptionHi": "मार्क्स का प्रतिशत, किसी संख्या का प्रतिशत और बदलाव निकालें।"
+    },
+    {
+      "icon": "calendarDays",
+      "name": "Date Difference Calculator",
+      "slug": "date-calculator",
+      "nameHi": "तारीख अंतर कैलकुलेटर",
+      "category": "sarkari",
+      "available": true,
+      "description": "Find the difference between two dates and add/subtract days.",
+      "descriptionHi": "दो तारीखों के बीच अंतर निकालें और दिन जोड़ें/घटाएं।"
+    },
+    {
+      "icon": "fileText",
+      "name": "Resume / CV Maker",
+      "slug": "resume-maker",
+      "nameHi": "रिज्यूमे / CV मेकर",
+      "category": "sarkari",
+      "available": true,
+      "description": "Create a clean resume and download it as PDF.",
+      "descriptionHi": "साफ-सुथरा रिज्यूमे बनाएं और PDF में डाउनलोड करें।"
+    },
+    {
+      "icon": "heart",
+      "name": "Marriage Biodata Maker",
+      "slug": "biodata-maker",
+      "nameHi": "मैरिज बायोडाटा मेकर",
+      "category": "sarkari",
+      "available": true,
+      "description": "Create a marriage biodata and download it as PDF.",
+      "descriptionHi": "मैरिज बायोडाटा बनाएं और PDF में डाउनलोड करें।"
+    }
+  ],
+  "posts": [
+    {
+      "body": [
+        "Stay updated with the most important current affairs for December 2026, curated for SSC, Railway, Banking, UPSC and state exams.",
+        "## National",
+        "Key government schemes, appointments and policy decisions of the month.",
+        "## International",
+        "Important summits, agreements and global events.",
+        "## Sports",
+        "Major tournaments, winners and records."
+      ],
+      "slug": "current-affairs-december-2026",
+      "tags": [
+        "Current Affairs",
+        "GK",
+        "December 2026"
+      ],
+      "badge": "new",
+      "title": "Current Affairs December 2026 — Daily GK Update",
+      "views": 12100,
+      "excerpt": "Daily current affairs for December 2026 with important national, international, sports and exam-oriented GK updates.",
+      "titleHi": "करेंट अफेयर्स दिसंबर 2026 — डेली GK अपडेट",
+      "category": "current-affairs",
+      "excerptHi": "दिसंबर 2026 के डेली करेंट अफेयर्स — महत्वपूर्ण राष्ट्रीय, अंतरराष्ट्रीय, खेल और परीक्षा-उपयोगी GK अपडेट।",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "fee": [
+        {
+          "label": "General / OBC / EWS",
+          "value": "₹ 400/-"
+        },
+        {
+          "label": "SC / ST",
+          "value": "₹ 200/-"
+        },
+        {
+          "label": "Female (All Category)",
+          "value": "₹ 200/-"
+        }
+      ],
+      "body": [
+        "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB) has invited online applications for Constable (Civil Police) and Constable (Special Security Force) posts. Interested candidates who meet the eligibility can apply through the official portal.",
+        "## Vacancy Details",
+        "A total of 2954 vacancies have been announced. Candidates are advised to read the official notification carefully before applying.",
+        "## Selection Process",
+        "The selection will be based on a written examination (Computer Based Test), Document Verification, Physical Standard Test (PST) and Physical Efficiency Test (PET).",
+        "## How to Apply",
+        "Visit the official UPPRPB website, complete the one-time registration, fill the application form, upload documents and pay the application fee before the last date."
+      ],
+      "faqs": [
+        {
+          "a": "Online apply karne ki last date 15 January 2027 hai.",
+          "q": "UP Police Constable 2027 ke liye last date kya hai?"
+        },
+        {
+          "a": "Candidate ko kisi recognized board se 12th (Intermediate) pass hona chahiye.",
+          "q": "UP Police Constable ke liye qualification kya chahiye?"
+        },
+        {
+          "a": "Is recruitment me total 2954 posts hain — Civil Police 2600 aur SSF 354.",
+          "q": "Total kitne posts hain?"
+        }
+      ],
+      "slug": "up-police-constable-2027",
+      "tags": [
+        "UP Police",
+        "Police Job",
+        "12th Pass",
+        "Uttar Pradesh"
+      ],
+      "badge": "new",
+      "dates": [
+        {
+          "label": "Application Begin",
+          "value": "20 December 2026"
+        },
+        {
+          "label": "Last Date for Apply Online",
+          "value": "15 January 2027"
+        },
+        {
+          "label": "Last Date Pay Exam Fee",
+          "value": "15 January 2027"
+        },
+        {
+          "label": "Exam Date",
+          "value": "March 2027 (Tentative)"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "label": "Apply Online",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Download Notification",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Official Website"
+        }
+      ],
+      "state": "Uttar Pradesh",
+      "title": "UP Police Constable Online Form 2027 (2954 Posts)",
+      "views": 48210,
+      "excerpt": "UPPRPB has released the UP Police Constable 2027 notification for 2954 Civil Police and SSF posts. 12th pass candidates can apply online before the last date.",
+      "titleHi": "UP पुलिस कांस्टेबल ऑनलाइन फॉर्म 2027 (2954 पद)",
+      "vacancy": [
+        {
+          "post": "Constable Civil Police",
+          "total": "2600",
+          "eligibility": "12th Passed"
+        },
+        {
+          "post": "Constable SSF",
+          "total": "354",
+          "eligibility": "12th Passed"
+        }
+      ],
+      "ageLimit": [
+        {
+          "label": "Minimum Age",
+          "value": "18 Years"
+        },
+        {
+          "label": "Maximum Age",
+          "value": "25 Years"
+        },
+        {
+          "label": "Age Relaxation",
+          "value": "As per UPPRPB rules"
+        }
+      ],
+      "category": "latest-jobs",
+      "featured": true,
+      "lastDate": "2027-01-15",
+      "postName": "Constable (Civil Police & Special Security Force)",
+      "excerptHi": "UPPRPB ने UP पुलिस कांस्टेबल 2027 के लिए 2954 सिविल पुलिस और SSF पदों की अधिसूचना जारी की है। 12वीं पास अभ्यर्थी अंतिम तिथि से पहले ऑनलाइन आवेदन करें।",
+      "selection": [
+        "Written Examination (CBT)",
+        "Physical Standard Test (PST)",
+        "Physical Efficiency Test (PET)",
+        "Document Verification",
+        "Medical Examination"
+      ],
+      "updatedAt": "2026-12-16",
+      "howToApply": [
+        "Open the official website and register with your mobile number and email.",
+        "Fill the online application form with personal and educational details.",
+        "Upload a recent photograph, signature and required documents.",
+        "Pay the application fee online and submit the form.",
+        "Download the final submitted application for future reference."
+      ],
+      "totalPosts": "2954",
+      "eligibility": [
+        "Candidates must have passed 10+2 (Intermediate) from a recognized board.",
+        "Height (Male): 168 cm, Female: 152 cm (as per category rules).",
+        "Chest (Male): 79 cm + 5 cm expansion.",
+        "Must be an Indian citizen."
+      ],
+      "publishedAt": "2026-12-15",
+      "organization": "UP Police Recruitment Board (UPPRPB)",
+      "qualification": [
+        "12th"
+      ]
+    },
+    {
+      "slug": "uppsc-pre-answer-key-2026",
+      "tags": [
+        "UPPSC",
+        "Answer Key",
+        "UP"
+      ],
+      "badge": "out",
+      "dates": [
+        {
+          "label": "Answer Key Release",
+          "value": "14 December 2026"
+        },
+        {
+          "label": "Objection Last Date",
+          "value": "20 December 2026"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "label": "Download Answer Key",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Raise Objection",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Official Website"
+        }
+      ],
+      "state": "Uttar Pradesh",
+      "title": "UPPSC Pre Answer Key 2026 — Out",
+      "views": 27600,
+      "excerpt": "UPPSC has released the Preliminary Exam 2026 answer key. Check the official answer key and raise objections before the last date.",
+      "titleHi": "UPPSC प्री आंसर की 2026 — जारी",
+      "category": "answer-key",
+      "excerptHi": "UPPSC ने प्रारंभिक परीक्षा 2026 की आंसर की जारी कर दी है। आधिकारिक आंसर की देखें और अंतिम तिथि से पहले ऑब्जेक्शन दर्ज करें।",
+      "publishedAt": "2026-12-14",
+      "organization": "Uttar Pradesh Public Service Commission (UPPSC)"
+    },
+    {
+      "fee": [
+        {
+          "label": "All Category",
+          "value": "₹ 550/-"
+        }
+      ],
+      "faqs": [
+        {
+          "a": "17.5 se 21 years tak.",
+          "q": "Navy SSR/AA age limit?"
+        }
+      ],
+      "slug": "indian-navy-ssr-aa-2027",
+      "tags": [
+        "Indian Navy",
+        "Defence",
+        "12th Pass",
+        "Agniveer"
+      ],
+      "badge": "new",
+      "dates": [
+        {
+          "label": "Application Begin",
+          "value": "18 December 2026"
+        },
+        {
+          "label": "Last Date for Apply Online",
+          "value": "20 January 2027"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "label": "Apply Online",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Download Notification",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Official Website"
+        }
+      ],
+      "state": "All India",
+      "title": "Indian Navy SSR / AA Recruitment 2027",
+      "views": 29800,
+      "excerpt": "Indian Navy Agniveer SSR and AA 2027 batch recruitment for 3400 posts. 12th pass with PCM can apply online.",
+      "titleHi": "भारतीय नौसेना SSR / AA भर्ती 2027",
+      "vacancy": [
+        {
+          "post": "Agniveer SSR",
+          "total": "2200",
+          "eligibility": "12th with Maths & Physics"
+        },
+        {
+          "post": "Agniveer AA",
+          "total": "1200",
+          "eligibility": "12th with Maths & Physics"
+        }
+      ],
+      "ageLimit": [
+        {
+          "label": "Minimum Age",
+          "value": "17.5 Years"
+        },
+        {
+          "label": "Maximum Age",
+          "value": "21 Years"
+        }
+      ],
+      "category": "latest-jobs",
+      "lastDate": "2027-01-20",
+      "postName": "Agniveer SSR / AA",
+      "excerptHi": "भारतीय नौसेना अग्निवीर SSR और AA 2027 बैच भर्ती 3400 पदों के लिए। PCM के साथ 12वीं पास अभ्यर्थी ऑनलाइन आवेदन कर सकते हैं।",
+      "selection": [
+        "Computer Based Test",
+        "PFT",
+        "Medical",
+        "Merit List"
+      ],
+      "howToApply": [
+        "Register on the Indian Navy recruitment portal.",
+        "Fill the Agniveer application form.",
+        "Upload documents and pay the fee.",
+        "Submit before the last date."
+      ],
+      "totalPosts": "3400",
+      "eligibility": [
+        "12th passed with Maths and Physics.",
+        "Unmarried Indian male/female candidates."
+      ],
+      "publishedAt": "2026-12-14",
+      "organization": "Indian Navy",
+      "qualification": [
+        "12th"
+      ]
+    },
+    {
+      "body": [
+        "PM Kisan Samman Nidhi provides ₹6000 per year to eligible farmer families in three installments of ₹2000 each.",
+        "## How to Check Status",
+        "Visit the official PM Kisan portal, enter your Aadhaar number or registration number, and check the beneficiary status and installment history."
+      ],
+      "slug": "pm-kisan-2026",
+      "tags": [
+        "PM Kisan",
+        "Yojana",
+        "Farmers"
+      ],
+      "badge": "new",
+      "links": [
+        {
+          "href": "#",
+          "label": "Check Beneficiary Status",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "New Registration",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Official Website"
+        }
+      ],
+      "state": "All India",
+      "title": "PM Kisan Samman Nidhi 2026 — Beneficiary Status & Installment",
+      "views": 52400,
+      "excerpt": "PM Kisan 2026 installment released. Check beneficiary status, e-KYC, new registration and payment details.",
+      "titleHi": "पीएम किसान सम्मान निधि 2026 — लाभार्थी स्टेटस और किस्त",
+      "category": "sarkari-yojana",
+      "featured": true,
+      "excerptHi": "पीएम किसान 2026 किस्त जारी। लाभार्थी स्टेटस, ई-केवाईसी, नई रजिस्ट्रेशन और भुगतान विवरण देखें।",
+      "publishedAt": "2026-12-13",
+      "organization": "Ministry of Agriculture"
+    },
+    {
+      "faqs": [
+        {
+          "a": "Official website par registration number aur password se check karein.",
+          "q": "SSC CGL result kaise check karein?"
+        }
+      ],
+      "slug": "ssc-cgl-result-2026",
+      "tags": [
+        "SSC",
+        "CGL",
+        "Result"
+      ],
+      "badge": "result-out",
+      "dates": [
+        {
+          "label": "Result Declared",
+          "value": "12 December 2026"
+        },
+        {
+          "label": "Tier-II Exam Date",
+          "value": "February 2027"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "label": "Check Result",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Download Cut-Off PDF",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Official Website"
+        }
+      ],
+      "state": "All India",
+      "title": "SSC CGL Tier-I Result 2026 — Out",
+      "views": 71200,
+      "excerpt": "SSC has declared the CGL Tier-I Result 2026. Candidates can check their result, cut-off marks and Tier-II exam date here.",
+      "titleHi": "SSC CGL टियर-I रिजल्ट 2026 — जारी",
+      "category": "result",
+      "featured": true,
+      "excerptHi": "SSC ने CGL टियर-I रिजल्ट 2026 घोषित कर दिया है। अभ्यर्थी यहां रिजल्ट, कट-ऑफ मार्क्स और टियर-II परीक्षा तिथि देख सकते हैं।",
+      "publishedAt": "2026-12-12",
+      "organization": "Staff Selection Commission (SSC)"
+    },
+    {
+      "fee": [
+        {
+          "label": "All Category",
+          "value": "₹ 0/-"
+        }
+      ],
+      "faqs": [
+        {
+          "a": "Total 23753 posts hain.",
+          "q": "UP Anganwadi ke liye kitni vacancy?"
+        }
+      ],
+      "slug": "up-anganwadi-bharti-2026",
+      "tags": [
+        "Anganwadi",
+        "UP",
+        "10th Pass",
+        "12th Pass",
+        "Female"
+      ],
+      "badge": "new",
+      "dates": [
+        {
+          "label": "Application Begin",
+          "value": "12 December 2026"
+        },
+        {
+          "label": "Last Date for Apply Online",
+          "value": "05 January 2027"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "label": "Apply Online",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Download Notification",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Official Website"
+        }
+      ],
+      "state": "Uttar Pradesh",
+      "title": "UP Anganwadi Bharti 2026 — Online Form",
+      "views": 88900,
+      "excerpt": "UP Anganwadi Bharti 2026 for 23753 Worker and Helper posts. 10th and 12th pass female candidates can apply online district-wise.",
+      "titleHi": "UP आंगनबाड़ी भर्ती 2026 — ऑनलाइन फॉर्म",
+      "vacancy": [
+        {
+          "post": "Anganwadi Worker",
+          "total": "10500",
+          "eligibility": "12th Passed"
+        },
+        {
+          "post": "Anganwadi Helper",
+          "total": "13253",
+          "eligibility": "10th Passed"
+        }
+      ],
+      "ageLimit": [
+        {
+          "label": "Minimum Age",
+          "value": "18 Years"
+        },
+        {
+          "label": "Maximum Age",
+          "value": "35 Years"
+        }
+      ],
+      "category": "latest-jobs",
+      "lastDate": "2027-01-05",
+      "postName": "Anganwadi Worker / Helper",
+      "excerptHi": "UP आंगनबाड़ी भर्ती 2026 में 23753 वर्कर और हेल्पर पद। 10वीं और 12वीं पास महिला अभ्यर्थी जिला-वार ऑनलाइन आवेदन कर सकती हैं।",
+      "selection": [
+        "Merit Based (Qualification)",
+        "Document Verification"
+      ],
+      "howToApply": [
+        "Visit the official UP Anganwadi portal.",
+        "Select your district and register.",
+        "Fill the form and upload documents.",
+        "Submit and download the receipt."
+      ],
+      "totalPosts": "23753",
+      "eligibility": [
+        "Worker: 12th passed. Helper: 10th passed.",
+        "Female candidates only."
+      ],
+      "publishedAt": "2026-12-12",
+      "organization": "Department of Women & Child Development, UP",
+      "qualification": [
+        "10th",
+        "12th"
+      ]
+    },
+    {
+      "slug": "lnmu-ug-admit-card-2026",
+      "tags": [
+        "LNMU",
+        "University",
+        "Admit Card",
+        "Bihar"
+      ],
+      "badge": "out",
+      "links": [
+        {
+          "href": "#",
+          "label": "Download Admit Card",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Official Website"
+        }
+      ],
+      "state": "Bihar",
+      "title": "LNMU UG 5th Semester Admit Card 2026",
+      "views": 21800,
+      "excerpt": "LNMU has released the UG 5th semester admit card 2026 for the 2024-28 session. Download your hall ticket from the official website.",
+      "titleHi": "LNMU UG 5वां सेमेस्टर एडमिट कार्ड 2026",
+      "category": "university",
+      "excerptHi": "LNMU ने 2024-28 सेशन के लिए UG 5वें सेमेस्टर का एडमिट कार्ड 2026 जारी किया है। आधिकारिक वेबसाइट से हॉल टिकट डाउनलोड करें।",
+      "publishedAt": "2026-12-11",
+      "organization": "Lalit Narayan Mithila University (LNMU)"
+    },
+    {
+      "body": [
+        "SSC GD Constable exam consists of four subjects: General Intelligence & Reasoning, General Knowledge & General Awareness, Elementary Mathematics and English/Hindi.",
+        "## Exam Pattern",
+        "The CBT has 80 questions of 80 marks (each 1 mark). Negative marking of 0.25 marks applies for wrong answers.",
+        "## Subject-wise Syllabus",
+        "Reasoning: analogies, coding-decoding, series, syllogism, spatial reasoning. GK: current affairs, history, geography, polity, science. Maths: number system, percentages, profit-loss, time-work, geometry. English/Hindi: grammar, vocabulary, comprehension."
+      ],
+      "slug": "ssc-gd-syllabus-2027",
+      "tags": [
+        "SSC GD",
+        "Syllabus",
+        "Exam Pattern"
+      ],
+      "badge": "new",
+      "links": [
+        {
+          "href": "#",
+          "label": "Download Syllabus PDF",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Official Website"
+        }
+      ],
+      "state": "All India",
+      "title": "SSC GD Constable Syllabus 2027 & Exam Pattern",
+      "views": 19400,
+      "excerpt": "Complete SSC GD Constable 2027 syllabus with subject-wise topics, exam pattern, marking scheme and preparation tips.",
+      "titleHi": "SSC GD कांस्टेबल सिलेबस 2027 और एग्जाम पैटर्न",
+      "category": "syllabus",
+      "excerptHi": "SSC GD कांस्टेबल 2027 का पूरा सिलेबस, विषय-वार टॉपिक, एग्जाम पैटर्न, मार्किंग स्कीम और तैयारी के टिप्स।",
+      "publishedAt": "2026-12-11",
+      "organization": "Staff Selection Commission (SSC)"
+    },
+    {
+      "fee": [
+        {
+          "label": "General / OBC / EWS",
+          "value": "₹ 850/-"
+        },
+        {
+          "label": "SC / ST / PH",
+          "value": "₹ 100/-"
+        }
+      ],
+      "faqs": [
+        {
+          "a": "08 January 2027.",
+          "q": "RBI Grade B last date?"
+        }
+      ],
+      "slug": "rbi-grade-b-2026",
+      "tags": [
+        "RBI",
+        "Banking",
+        "Graduate"
+      ],
+      "badge": "out",
+      "dates": [
+        {
+          "label": "Application Begin",
+          "value": "10 December 2026"
+        },
+        {
+          "label": "Last Date for Apply Online",
+          "value": "08 January 2027"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "label": "Apply Online",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Download Notification",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Official Website"
+        }
+      ],
+      "state": "All India",
+      "title": "RBI Grade B Officer Recruitment 2026",
+      "views": 33500,
+      "excerpt": "RBI Grade B Officer 2026 notification out for 94 posts. Graduates can apply online for one of the most prestigious banking jobs.",
+      "titleHi": "RBI ग्रेड B ऑफिसर भर्ती 2026",
+      "vacancy": [
+        {
+          "post": "Grade B Officer",
+          "total": "94",
+          "eligibility": "Graduate"
+        }
+      ],
+      "ageLimit": [
+        {
+          "label": "Minimum Age",
+          "value": "21 Years"
+        },
+        {
+          "label": "Maximum Age",
+          "value": "30 Years"
+        }
+      ],
+      "category": "latest-jobs",
+      "lastDate": "2027-01-08",
+      "postName": "Grade B Officer",
+      "excerptHi": "RBI ग्रेड B ऑफिसर 2026 के 94 पदों की अधिसूचना जारी। ग्रेजुएट अभ्यर्थी सबसे प्रतिष्ठित बैंकिंग नौकरी के लिए ऑनलाइन आवेदन करें।",
+      "selection": [
+        "Phase-I Online Exam",
+        "Phase-II Exam",
+        "Interview"
+      ],
+      "howToApply": [
+        "Visit the RBI official recruitment page.",
+        "Fill the Grade B application form.",
+        "Upload documents and pay the fee.",
+        "Submit before the last date."
+      ],
+      "totalPosts": "94",
+      "eligibility": [
+        "Bachelor degree with minimum 60% marks (50% for SC/ST/PwBD)."
+      ],
+      "publishedAt": "2026-12-10",
+      "organization": "Reserve Bank of India (RBI)",
+      "qualification": [
+        "Graduate"
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "a": "Application number aur date of birth se download karein.",
+          "q": "CTET admit card kaise download karein?"
+        }
+      ],
+      "slug": "ctet-admit-card-2026",
+      "tags": [
+        "CTET",
+        "Admit Card",
+        "Teaching"
+      ],
+      "badge": "out",
+      "dates": [
+        {
+          "label": "Admit Card Release",
+          "value": "10 December 2026"
+        },
+        {
+          "label": "Exam Date",
+          "value": "12–13 December 2026"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "label": "Download Admit Card",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Exam City Slip",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Official Website"
+        }
+      ],
+      "state": "All India",
+      "title": "CTET Admit Card 2026 — Download Link Active",
+      "views": 51200,
+      "excerpt": "CTET December 2026 admit card has been released. Download your hall ticket, check exam city, reporting time and important instructions.",
+      "titleHi": "CTET एडमिट कार्ड 2026 — डाउनलोड लिंक एक्टिव",
+      "category": "admit-card",
+      "featured": true,
+      "excerptHi": "CTET दिसंबर 2026 एडमिट कार्ड जारी हो गया है। हॉल टिकट डाउनलोड करें, परीक्षा शहर, रिपोर्टिंग टाइम और जरूरी निर्देश देखें।",
+      "publishedAt": "2026-12-10",
+      "organization": "Central Board of Secondary Education (CBSE)"
+    },
+    {
+      "fee": [
+        {
+          "label": "General / OBC / EWS",
+          "value": "₹ 100/-"
+        },
+        {
+          "label": "SC / ST / PH / Female",
+          "value": "₹ 0/-"
+        }
+      ],
+      "body": [
+        "Staff Selection Commission (SSC) invites online applications for Combined Higher Secondary Level (CHSL) Examination 2026 for recruitment to Lower Division Clerk (LDC), Junior Secretariat Assistant (JSA) and Data Entry Operator (DEO) posts.",
+        "## Selection Process",
+        "The exam consists of Tier-I (Computer Based Test) and Tier-II (Descriptive/Typing/Skill Test). Final selection is based on merit and document verification."
+      ],
+      "faqs": [
+        {
+          "a": "08 January 2027 tak online apply kar sakte hain.",
+          "q": "SSC CHSL 2026 last date?"
+        },
+        {
+          "a": "Haan, 12th pass candidates apply kar sakte hain.",
+          "q": "Kya 12th pass CHSL ke liye eligible hai?"
+        }
+      ],
+      "slug": "ssc-chsl-2026",
+      "tags": [
+        "SSC",
+        "CHSL",
+        "12th Pass",
+        "Central Government"
+      ],
+      "badge": "new",
+      "dates": [
+        {
+          "label": "Application Begin",
+          "value": "10 December 2026"
+        },
+        {
+          "label": "Last Date for Apply Online",
+          "value": "08 January 2027"
+        },
+        {
+          "label": "Tier-I Exam Date",
+          "value": "February–March 2027"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "label": "Apply Online",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Download Notification",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Official Website"
+        }
+      ],
+      "state": "All India",
+      "title": "SSC CHSL 10+2 Recruitment 2026",
+      "views": 39120,
+      "excerpt": "SSC has released the CHSL notification for 3712 LDC, JSA and DEO posts. 12th pass candidates across India can apply online.",
+      "titleHi": "SSC CHSL 10+2 भर्ती 2026",
+      "vacancy": [
+        {
+          "post": "LDC / JSA",
+          "total": "2049",
+          "eligibility": "12th Passed"
+        },
+        {
+          "post": "DEO",
+          "total": "1663",
+          "eligibility": "12th Passed + Science/Maths"
+        }
+      ],
+      "ageLimit": [
+        {
+          "label": "Minimum Age",
+          "value": "18 Years"
+        },
+        {
+          "label": "Maximum Age",
+          "value": "27 Years"
+        }
+      ],
+      "category": "latest-jobs",
+      "featured": true,
+      "lastDate": "2027-01-08",
+      "postName": "LDC / JSA / DEO",
+      "excerptHi": "SSC ने 3712 LDC, JSA और DEO पदों के लिए CHSL अधिसूचना जारी की है। 12वीं पास अभ्यर्थी ऑनलाइन आवेदन कर सकते हैं।",
+      "selection": [
+        "Tier-I CBT",
+        "Tier-II",
+        "Skill / Typing Test",
+        "Document Verification"
+      ],
+      "howToApply": [
+        "Register on the SSC OTR portal.",
+        "Fill the CHSL application form and choose exam centres.",
+        "Upload photo and signature as per SSC specifications.",
+        "Pay the fee and submit the form before the last date."
+      ],
+      "totalPosts": "3712",
+      "eligibility": [
+        "10+2 (Intermediate) passed from a recognized board.",
+        "Typing speed of 35 WPM in English or 30 WPM in Hindi (for LDC/JSA)."
+      ],
+      "publishedAt": "2026-12-10",
+      "organization": "Staff Selection Commission (SSC)",
+      "qualification": [
+        "12th"
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "a": "₹20,000 assistance aur ₹10 lakh tak interest-free loan.",
+          "q": "CM Kamal Yojana me kitna paisa milta hai?"
+        }
+      ],
+      "slug": "cm-kamal-yojana-2026",
+      "tags": [
+        "CM Kamal Yojana",
+        "UP",
+        "Women",
+        "Yojana"
+      ],
+      "badge": "new",
+      "dates": [
+        {
+          "label": "Application Begin",
+          "value": "10 December 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "31 January 2027"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "label": "Apply Online",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Check Status",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Official Website"
+        }
+      ],
+      "state": "Uttar Pradesh",
+      "title": "CM Kamal Yojana 2026 — UP Women Scheme Online Apply",
+      "views": 61300,
+      "excerpt": "CM Kamal Yojana 2026 offers ₹20,000 assistance and interest-free loans up to ₹10 lakh for women in Uttar Pradesh. Check eligibility and apply.",
+      "titleHi": "सीएम कमल योजना 2026 — UP महिला योजना ऑनलाइन आवेदन",
+      "category": "sarkari-yojana",
+      "lastDate": "2027-01-31",
+      "excerptHi": "सीएम कमल योजना 2026 में उत्तर प्रदेश की महिलाओं को ₹20,000 सहायता और ₹10 लाख तक ब्याजमुक्त लोन। पात्रता देखें और आवेदन करें।",
+      "eligibility": [
+        "Applicant must be a woman resident of Uttar Pradesh.",
+        "Age between 18 and 60 years.",
+        "Family income below the prescribed limit."
+      ],
+      "publishedAt": "2026-12-10",
+      "organization": "Government of Uttar Pradesh"
+    },
+    {
+      "slug": "ssc-mts-admit-card-2026",
+      "tags": [
+        "SSC",
+        "MTS",
+        "Admit Card"
+      ],
+      "badge": "out",
+      "links": [
+        {
+          "href": "#",
+          "label": "Download Admit Card",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Official Website"
+        }
+      ],
+      "state": "All India",
+      "title": "SSC MTS Admit Card 2026 — Exam City Slip",
+      "views": 38200,
+      "excerpt": "SSC MTS 2026 admit card and exam city intimation slip released. Download region-wise hall ticket.",
+      "titleHi": "SSC MTS एडमिट कार्ड 2026 — एग्जाम सिटी स्लिप",
+      "category": "admit-card",
+      "excerptHi": "SSC MTS 2026 एडमिट कार्ड और एग्जाम सिटी स्लिप जारी। रीजन-वार हॉल टिकट डाउनलोड करें।",
+      "publishedAt": "2026-12-09",
+      "organization": "Staff Selection Commission (SSC)"
+    },
+    {
+      "slug": "rrb-group-d-result-2026",
+      "tags": [
+        "Railway",
+        "RRB",
+        "Group D",
+        "Result"
+      ],
+      "badge": "result-out",
+      "links": [
+        {
+          "href": "#",
+          "label": "Check Result",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Zone-wise PDF",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Official Website"
+        }
+      ],
+      "state": "All India",
+      "title": "RRB Group D Result 2026 — Check Now",
+      "views": 62300,
+      "excerpt": "RRB Group D result 2026 is out for CEN 09/2025. Check zone-wise PET shortlist PDF, cut-off marks and scorecard.",
+      "titleHi": "RRB ग्रुप D रिजल्ट 2026 — अभी देखें",
+      "category": "result",
+      "excerptHi": "RRB ग्रुप D रिजल्ट 2026 CEN 09/2025 के लिए जारी। जोन-वार PET शॉर्टलिस्ट PDF, कट-ऑफ और स्कोरकार्ड देखें।",
+      "publishedAt": "2026-12-08",
+      "organization": "Railway Recruitment Board (RRB)"
+    },
+    {
+      "body": [
+        "## 1. SSC CHSL",
+        "LDC, JSA and DEO posts with a 12th pass eligibility and pay level 2-4.",
+        "## 2. Railway RRB NTPC",
+        "Clerk, Goods Guard and Station Master posts for 12th and graduate candidates.",
+        "## 3. SSC GD Constable",
+        "Constable posts in CAPFs, NIA, SSF and Assam Rifles for 10th/12th pass candidates.",
+        "## 4. Police Constable",
+        "State police constable recruitment offers stable government jobs for 12th pass candidates.",
+        "## 5. Indian Navy / Army / Air Force",
+        "Defence entry schemes like Agniveer offer a prestigious career after 12th."
+      ],
+      "slug": "top-government-jobs-after-12th",
+      "tags": [
+        "Career",
+        "12th Pass",
+        "Jobs"
+      ],
+      "badge": "new",
+      "title": "Top 10 Government Jobs After 12th in 2027",
+      "views": 15900,
+      "excerpt": "Looking for a government job after 12th? Here are the top 10 sarkari job options with eligibility, salary and exam details.",
+      "titleHi": "2027 में 12वीं के बाद टॉप 10 सरकारी नौकरियां",
+      "category": "career",
+      "excerptHi": "12वीं के बाद सरकारी नौकरी चाहिए? यहां पात्रता, सैलरी और परीक्षा विवरण के साथ टॉप 10 सरकारी नौकरी के विकल्प हैं।",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "slug": "bihar-stet-result-2026",
+      "tags": [
+        "Bihar",
+        "STET",
+        "BSEB",
+        "Result"
+      ],
+      "badge": "result-out",
+      "links": [
+        {
+          "href": "#",
+          "label": "Check Result",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Official Website"
+        }
+      ],
+      "state": "Bihar",
+      "title": "Bihar STET Result 2026 — BSEB",
+      "views": 44100,
+      "excerpt": "BSEB has declared the Bihar STET 2026 result. Candidates can check their scorecard and qualifying status online.",
+      "titleHi": "बिहार STET रिजल्ट 2026 — BSEB",
+      "category": "result",
+      "excerptHi": "BSEB ने बिहार STET 2026 का रिजल्ट घोषित कर दिया है। अभ्यर्थी ऑनलाइन स्कोरकार्ड और क्वालिफाइंग स्टेटस देख सकते हैं।",
+      "publishedAt": "2026-12-06",
+      "organization": "Bihar School Examination Board (BSEB)"
+    },
+    {
+      "fee": [
+        {
+          "label": "General / OBC / EWS",
+          "value": "₹ 675/-"
+        },
+        {
+          "label": "SC / ST / Female",
+          "value": "₹ 180/-"
+        }
+      ],
+      "faqs": [
+        {
+          "a": "21391 posts hain.",
+          "q": "Bihar Police Constable total posts?"
+        }
+      ],
+      "slug": "bihar-police-constable-2026",
+      "tags": [
+        "Bihar Police",
+        "CSBC",
+        "12th Pass",
+        "Bihar"
+      ],
+      "badge": "out",
+      "dates": [
+        {
+          "label": "Application Begin",
+          "value": "05 December 2026"
+        },
+        {
+          "label": "Last Date for Apply Online",
+          "value": "10 January 2027"
+        },
+        {
+          "label": "Written Exam Date",
+          "value": "March 2027"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "label": "Apply Online",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Download Notification",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Official Website"
+        }
+      ],
+      "state": "Bihar",
+      "title": "Bihar Police Constable Recruitment 2026 (CSBC)",
+      "views": 67300,
+      "excerpt": "CSBC Bihar Police Constable 2026 recruitment for 21391 posts. 12th pass candidates can apply online for Bihar Police, BMP and other units.",
+      "titleHi": "बिहार पुलिस कांस्टेबल भर्ती 2026 (CSBC)",
+      "vacancy": [
+        {
+          "post": "Constable",
+          "total": "21391",
+          "eligibility": "12th Passed"
+        }
+      ],
+      "ageLimit": [
+        {
+          "label": "Minimum Age",
+          "value": "18 Years"
+        },
+        {
+          "label": "Maximum Age (Male)",
+          "value": "25 Years"
+        },
+        {
+          "label": "Maximum Age (Female)",
+          "value": "28 Years"
+        }
+      ],
+      "category": "latest-jobs",
+      "featured": true,
+      "lastDate": "2027-01-10",
+      "postName": "Constable",
+      "excerptHi": "CSBC बिहार पुलिस कांस्टेबल 2026 भर्ती 21391 पदों के लिए। 12वीं पास अभ्यर्थी बिहार पुलिस, BMP और अन्य यूनिट के लिए ऑनलाइन आवेदन करें।",
+      "selection": [
+        "Written Exam",
+        "PET/PST",
+        "Document Verification",
+        "Medical"
+      ],
+      "howToApply": [
+        "Visit the CSBC Bihar official website.",
+        "Register and fill the constable application.",
+        "Upload photo/signature and pay the fee.",
+        "Submit and take a printout."
+      ],
+      "totalPosts": "21391",
+      "eligibility": [
+        "12th passed from a recognized board.",
+        "Physical standards as per CSBC norms."
+      ],
+      "publishedAt": "2026-12-05",
+      "organization": "Central Selection Board of Constable (CSBC)",
+      "qualification": [
+        "12th"
+      ]
+    },
+    {
+      "fee": [
+        {
+          "label": "General / OBC",
+          "value": "₹ 500/-"
+        },
+        {
+          "label": "SC / ST",
+          "value": "₹ 300/-"
+        }
+      ],
+      "slug": "bihar-deled-admission-2027",
+      "tags": [
+        "Bihar",
+        "DElEd",
+        "Admission",
+        "12th Pass"
+      ],
+      "badge": "new",
+      "dates": [
+        {
+          "label": "Application Begin",
+          "value": "01 December 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "10 January 2027"
+        },
+        {
+          "label": "Entrance Exam",
+          "value": "February 2027"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "label": "Apply Online",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Download Notification",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Official Website"
+        }
+      ],
+      "state": "Bihar",
+      "title": "Bihar DElEd Admission 2027 — Online Form",
+      "views": 24800,
+      "excerpt": "Bihar DElEd 2027-29 admission form is now available. 12th pass candidates can apply online for the 2-year diploma in elementary education.",
+      "titleHi": "बिहार DElEd एडमिशन 2027 — ऑनलाइन फॉर्म",
+      "category": "admission",
+      "lastDate": "2027-01-10",
+      "excerptHi": "बिहार DElEd 2027-29 एडमिशन फॉर्म उपलब्ध है। 12वीं पास अभ्यर्थी 2 वर्षीय डिप्लोमा इन एलीमेंट्री एजुकेशन के लिए ऑनलाइन आवेदन करें।",
+      "publishedAt": "2026-12-01",
+      "organization": "Bihar School Examination Board (BSEB)",
+      "qualification": [
+        "12th"
+      ]
+    },
+    {
+      "fee": [
+        {
+          "label": "General / OBC",
+          "value": "₹ 600/-"
+        },
+        {
+          "label": "SC / ST / PH / Female",
+          "value": "₹ 150/-"
+        }
+      ],
+      "faqs": [
+        {
+          "a": "05 January 2027 hai.",
+          "q": "BPSC 72nd ke liye last date?"
+        }
+      ],
+      "slug": "bpsc-72nd-2026",
+      "tags": [
+        "BPSC",
+        "Bihar",
+        "Graduate",
+        "State PSC"
+      ],
+      "badge": "new",
+      "dates": [
+        {
+          "label": "Application Begin",
+          "value": "01 December 2026"
+        },
+        {
+          "label": "Last Date for Apply Online",
+          "value": "05 January 2027"
+        },
+        {
+          "label": "Prelims Exam Date",
+          "value": "April 2027"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "label": "Apply Online",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Download Notification",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Official Website"
+        }
+      ],
+      "state": "Bihar",
+      "title": "BPSC 72nd Combined Competitive Exam 2026",
+      "views": 41000,
+      "excerpt": "BPSC 72nd CCE notification out for 1298 posts. Graduates can apply online for prestigious Bihar government officer posts.",
+      "titleHi": "BPSC 72वीं संयुक्त प्रतियोगी परीक्षा 2026",
+      "vacancy": [
+        {
+          "post": "Various Officer Posts",
+          "total": "1298",
+          "eligibility": "Graduate"
+        }
+      ],
+      "ageLimit": [
+        {
+          "label": "Minimum Age",
+          "value": "20 / 22 Years"
+        },
+        {
+          "label": "Maximum Age (Male Gen)",
+          "value": "37 Years"
+        },
+        {
+          "label": "Maximum Age (Female/OBC)",
+          "value": "40 Years"
+        }
+      ],
+      "category": "latest-jobs",
+      "lastDate": "2027-01-05",
+      "postName": "SDM / DSP / Other Officer",
+      "excerptHi": "BPSC 72वीं CCE के लिए 1298 पदों की अधिसूचना जारी। ग्रेजुएट अभ्यर्थी बिहार सरकार के अधिकारी पदों के लिए ऑनलाइन आवेदन करें।",
+      "selection": [
+        "Prelims",
+        "Mains",
+        "Interview",
+        "Document Verification"
+      ],
+      "howToApply": [
+        "Register on the BPSC online portal.",
+        "Fill the 72nd CCE application form.",
+        "Upload documents and pay the fee.",
+        "Submit before the last date."
+      ],
+      "totalPosts": "1298",
+      "eligibility": [
+        "Bachelor degree in any discipline from a recognized university."
+      ],
+      "publishedAt": "2026-12-01",
+      "organization": "Bihar Public Service Commission (BPSC)",
+      "qualification": [
+        "Graduate"
+      ]
+    },
+    {
+      "fee": [
+        {
+          "label": "General / OBC / EWS",
+          "value": "₹ 500/-"
+        },
+        {
+          "label": "SC / ST / PH / Female",
+          "value": "₹ 250/-"
+        }
+      ],
+      "faqs": [
+        {
+          "a": "20 December 2026 tak apply karein.",
+          "q": "RRB NTPC last date?"
+        }
+      ],
+      "slug": "rrb-ntpc-2026",
+      "tags": [
+        "Railway",
+        "RRB",
+        "NTPC",
+        "Graduate",
+        "12th Pass"
+      ],
+      "badge": "last-date",
+      "dates": [
+        {
+          "label": "Application Begin",
+          "value": "25 November 2026"
+        },
+        {
+          "label": "Last Date for Apply Online",
+          "value": "20 December 2026"
+        },
+        {
+          "label": "CBT-1 Exam Date",
+          "value": "March 2027"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "label": "Apply Online",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Download Notification",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Official Website"
+        }
+      ],
+      "state": "All India",
+      "title": "RRB NTPC Graduate & Undergraduate Recruitment 2026",
+      "views": 55230,
+      "excerpt": "Railway RRB NTPC 2026 notification for 8113 posts. Graduate and 12th pass candidates can apply online. Last date is approaching.",
+      "titleHi": "RRB NTPC ग्रेजुएट और अंडरग्रेजुएट भर्ती 2026",
+      "vacancy": [
+        {
+          "post": "Graduate Level Posts",
+          "total": "3548",
+          "eligibility": "Graduate"
+        },
+        {
+          "post": "Undergraduate Posts",
+          "total": "4565",
+          "eligibility": "12th Passed"
+        }
+      ],
+      "ageLimit": [
+        {
+          "label": "Minimum Age",
+          "value": "18 Years"
+        },
+        {
+          "label": "Maximum Age",
+          "value": "33 Years"
+        }
+      ],
+      "category": "latest-jobs",
+      "featured": true,
+      "lastDate": "2026-12-20",
+      "postName": "Station Master / Goods Guard / Clerk",
+      "excerptHi": "रेलवे RRB NTPC 2026 के 8113 पदों के लिए अधिसूचना जारी। ग्रेजुएट और 12वीं पास अभ्यर्थी ऑनलाइन आवेदन करें। अंतिम तिथि नजदीक है।",
+      "selection": [
+        "CBT-1",
+        "CBT-2",
+        "Typing/Skill Test",
+        "Document Verification",
+        "Medical"
+      ],
+      "updatedAt": "2026-12-14",
+      "howToApply": [
+        "Visit the regional RRB website.",
+        "Complete registration and fill the NTPC application.",
+        "Upload photo, signature and pay the fee.",
+        "Submit and download the confirmation."
+      ],
+      "totalPosts": "8113",
+      "eligibility": [
+        "Graduate posts: Bachelor degree in any stream.",
+        "Undergraduate posts: 12th passed."
+      ],
+      "publishedAt": "2026-11-25",
+      "organization": "Railway Recruitment Board (RRB)",
+      "qualification": [
+        "12th",
+        "Graduate"
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "a": "31 January 2027 tak apply karein.",
+          "q": "NSP last date?"
+        }
+      ],
+      "slug": "nsp-scholarship-2026",
+      "tags": [
+        "Scholarship",
+        "NSP",
+        "Students"
+      ],
+      "badge": "new",
+      "dates": [
+        {
+          "label": "Application Begin",
+          "value": "15 November 2026"
+        },
+        {
+          "label": "Last Date",
+          "value": "31 January 2027"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "label": "Apply Online",
+          "primary": true
+        },
+        {
+          "href": "#",
+          "label": "Official Website"
+        }
+      ],
+      "state": "All India",
+      "title": "National Scholarship Portal (NSP) 2026-27 — Apply Online",
+      "views": 36700,
+      "excerpt": "NSP Scholarship 2026-27 online applications are open. Students can apply for central and state scholarships through the National Scholarship Portal.",
+      "titleHi": "नेशनल स्कॉलरशिप पोर्टल (NSP) 2026-27 — ऑनलाइन आवेदन",
+      "category": "scholarship",
+      "lastDate": "2027-01-31",
+      "excerptHi": "NSP स्कॉलरशिप 2026-27 के ऑनलाइन आवेदन शुरू हैं। छात्र नेशनल स्कॉलरशिप पोर्टल के जरिए केंद्र और राज्य स्कॉलरशिप के लिए आवेदन कर सकते हैं।",
+      "howToApply": [
+        "Register on the National Scholarship Portal.",
+        "Fill the scholarship application form.",
+        "Upload income, caste and marksheet documents.",
+        "Submit and track the application status."
+      ],
+      "eligibility": [
+        "Student must be studying in a recognized institution.",
+        "Family income should be within the scheme limit.",
+        "Aadhaar-linked bank account required for DBT."
+      ],
+      "publishedAt": "2026-11-15",
+      "organization": "Ministry of Education",
+      "qualification": [
+        "10th",
+        "12th",
+        "Graduate"
+      ]
+    }
+  ]
+}
