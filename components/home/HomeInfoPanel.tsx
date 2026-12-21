@@ -51,7 +51,7 @@ function UpdateStatusPill({ post, status }: { post: Post; status: PostStatus }) 
     return (
       <span className={cn(base, 'border-border bg-surface-2 text-text-soft')}>
         <AlertCircle className="h-3 w-3" aria-hidden="true" />
-        <T en="Link Unavailable" hi="लिंक उपलब्ध नहीं" />
+        <T en="View details" hi="विवरण देखें" />
       </span>
     );
   }

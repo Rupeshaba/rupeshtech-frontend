@@ -22,7 +22,7 @@ export function Header() {
   return (
     <>
       <header className="sticky top-0 z-40 border-b border-primary-900/20 bg-surface/95 shadow-sm backdrop-blur supports-[backdrop-filter]:bg-surface/90">
-        <div className="container-page flex h-16 items-center gap-2 sm:gap-3">
+        <div className="container-page flex h-14 items-center gap-2 sm:h-16 sm:gap-3">
           <Link href="/" className="flex min-w-0 shrink-0 items-center" aria-label="Rupesh Tech Home">
             <BrandLogo logoUrl={site.logoUrl} />
           </Link>
@@ -61,7 +61,7 @@ export function Header() {
                   key={item.key}
                   href={item.href}
                   aria-current={active ? 'page' : undefined}
-                  className={`inline-flex h-10 items-center border-b-2 px-3 text-[13px] font-bold transition-colors xl:px-3.5 xl:text-sm ${
+                  className={`inline-flex h-9 items-center border-b-2 px-3 text-[12.5px] font-bold transition-colors xl:px-3.5 ${
                     active
                       ? 'border-gold-400 bg-white/10 text-white'
                       : 'border-transparent text-white/85 hover:border-gold-300/60 hover:bg-white/10 hover:text-white'
@@ -73,7 +73,7 @@ export function Header() {
             })}
 
             <details className="group relative">
-              <summary className="flex h-10 cursor-pointer list-none items-center gap-1 border-b-2 border-transparent px-3 text-[13px] font-bold text-white/85 transition-colors hover:border-gold-300/60 hover:bg-white/10 hover:text-white xl:px-3.5 xl:text-sm">
+              <summary className="flex h-9 cursor-pointer list-none items-center gap-1 border-b-2 border-transparent px-3 text-[12.5px] font-bold text-white/85 transition-colors hover:border-gold-300/60 hover:bg-white/10 hover:text-white xl:px-3.5">
                 {label('More', 'और देखें')}
                 <ChevronDown className="h-3.5 w-3.5 transition-transform group-open:rotate-180" aria-hidden="true" />
               </summary>
@@ -103,7 +103,7 @@ export function Header() {
         </nav>
 
         <nav
-          className="flex gap-1 overflow-x-auto border-t border-border bg-surface-2/80 px-3 py-1.5 [scrollbar-width:none] lg:hidden [&::-webkit-scrollbar]:hidden"
+          className="flex gap-1 overflow-x-auto border-t border-border bg-surface-2/80 px-3 py-1 [scrollbar-width:none] lg:hidden [&::-webkit-scrollbar]:hidden"
           aria-label="Quick links"
         >
           {primaryNav.map((item) => {

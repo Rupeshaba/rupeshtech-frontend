@@ -186,25 +186,6 @@ export default async function ArticlePage({
               </div>
             ) : null}
 
-            {status.unverified && !status.expired && status.hasOfficialLink === false ? (
-              <div
-                role="status"
-                className="mb-5 flex gap-3 rounded-card border border-warning-200/80 bg-warning-50 p-4 text-sm dark:border-warning-500/25 dark:bg-warning-500/10"
-              >
-                <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-warning-600 dark:text-warning-400" aria-hidden="true" />
-                <div>
-                  <p className="font-bold text-warning-800 dark:text-warning-200">
-                    <T en="Official link not available yet" hi="आधिकारिक लिंक अभी उपलब्ध नहीं है" />
-                  </p>
-                  <p className="mt-1 leading-relaxed text-warning-800/90 dark:text-warning-200/80">
-                    <T
-                      en="We have not confirmed a working official link for this update yet. Always verify details on the official website before applying."
-                      hi="इस अपडेट के लिए काम करने वाला आधिकारिक लिंक अभी सत्यापित नहीं हुआ है। आवेदन से पहले आधिकारिक वेबसाइट पर जानकारी ज़रूर जांचें।"
-                    />
-                  </p>
-                </div>
-              </div>
-            ) : null}
 
             {status.closingSoon && !status.expired ? (
               <div
@@ -341,23 +322,13 @@ export default async function ArticlePage({
                 </div>
                 <div className="p-4 sm:p-5">
                   <ImportantLinks links={post.links} />
-                  {!status.hasOfficialLink ? (
-                    <p className="mt-3 flex items-start gap-2 rounded-btn bg-warning-50 px-3 py-2.5 text-xs leading-relaxed text-warning-800 dark:bg-warning-500/10 dark:text-warning-200">
-                      <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                      <T
-                        en="Links marked unavailable are not active yet. We only enable official links after confirming they work."
-                        hi="उपलब्ध नहीं दिखाए गए लिंक अभी सक्रिय नहीं हैं। हम काम करने की पुष्टि के बाद ही आधिकारिक लिंक चालू करते हैं।"
-                      />
-                    </p>
-                  ) : (
-                    <p className="mt-3 flex items-start gap-2 text-xs leading-relaxed text-muted">
-                      <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                      <T
-                        en="Always confirm dates, fees and eligibility on the official website before applying."
-                        hi="आवेदन से पहले तिथि, शुल्क और योग्यता आधिकारिक वेबसाइट पर जरूर जांचें।"
-                      />
-                    </p>
-                  )}
+                  <p className="mt-3 flex items-start gap-2 text-xs leading-relaxed text-muted">
+                    <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                    <T
+                      en="Always confirm dates, fees and eligibility on the official website before applying."
+                      hi="आवेदन से पहले तिथि, शुल्क और योग्यता आधिकारिक वेबसाइट पर जरूर जांचें।"
+                    />
+                  </p>
                 </div>
               </section>
             ) : null}

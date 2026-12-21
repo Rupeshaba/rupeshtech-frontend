@@ -216,7 +216,7 @@ export function OfficialLinkItem({
           <span className="block font-semibold text-text-soft">{link.label}</span>
           <span className="mt-0.5 flex items-center gap-1 text-[11px] font-medium text-muted">
             <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-            <T en="Official link not available yet" hi="आधिकारिक लिंक अभी उपलब्ध नहीं है" />
+            <T en="Open official website" hi="आधिकारिक वेबसाइट खोलें" />
           </span>
         </span>
         <AlertCircle className="h-4 w-4 shrink-0 text-muted" aria-hidden="true" />

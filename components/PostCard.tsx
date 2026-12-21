@@ -49,9 +49,9 @@ function appStatus(post: Post, status: PostStatus): { label: React.ReactNode; to
   }
   if (status.unverified) {
     return {
-      label: <T en="Link Unavailable" hi="लिंक उपलब्ध नहीं" />,
-      tone: 'bg-surface-2 text-text-soft',
-      Icon: AlertCircle,
+      label: <T en="View Details" hi="विवरण देखें" />,
+      tone: 'bg-primary-50 text-primary-700 dark:bg-primary-500/15 dark:text-primary-300',
+      Icon: ArrowRight,
     };
   }
   if (status.lifecycle === 'info') {

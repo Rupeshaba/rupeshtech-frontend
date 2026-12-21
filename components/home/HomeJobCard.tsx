@@ -44,9 +44,9 @@ function appStatus(
   }
   if (status.unverified) {
     return {
-      label: <T en="Link Unavailable" hi="लिंक उपलब्ध नहीं" />,
-      tone: 'border-border bg-surface-2 text-text-soft',
-      Icon: AlertCircle,
+      label: <T en="View Details" hi="विवरण देखें" />,
+      tone: 'border-primary-200/70 bg-primary-50 text-primary-700 dark:border-primary-500/20 dark:bg-primary-500/10 dark:text-primary-300',
+      Icon: ArrowRight,
     };
   }
   if (status.lifecycle === 'info') {

@@ -1,15 +1,13 @@
-import { Briefcase, LayoutGrid, ShieldCheck, Timer } from 'lucide-react';
+import { Briefcase, ShieldCheck, Timer } from 'lucide-react';
 import { Container } from '@/components/ui';
 import { HomeClassicIntro } from '@/components/home/HomeClassicIntro';
 import { HomeQuickLinks } from '@/components/home/HomeQuickLinks';
 import { HomeLinkBoard } from '@/components/home/HomeLinkBoard';
 import { HomeSectionHeading } from '@/components/home/HomeSectionHeading';
 import { HomeClosingSoon } from '@/components/home/HomeClosingSoon';
-import { HomeCategoryGrid } from '@/components/home/HomeCategoryGrid';
 import { HomeTrustStrip } from '@/components/home/HomeTrustStrip';
 import { ToolsShowcase } from '@/components/ToolsShowcase';
 import { SubscribeSection } from '@/components/SubscribeSection';
-import { T } from '@/components/i18n/T';
 import { ensureContent, getAllPosts } from '@/lib/content';
 import { getPostStatus, isExpiredPost } from '@/lib/contentStatus';
 
@@ -42,12 +40,6 @@ export default async function HomePage() {
             linkHi="सभी जॉब्स"
           />
           <HomeLinkBoard />
-          <p className="mt-4 rounded-btn border border-primary-100 bg-primary-50/70 px-3 py-2.5 text-xs leading-relaxed text-primary-900 dark:border-primary-500/20 dark:bg-primary-500/10 dark:text-primary-100">
-            <T
-              en="Every post includes exam dates, application fee, age limit, vacancy details, eligibility and official links. Always verify the latest information on the official website before applying."
-              hi="हर पोस्ट में परीक्षा तिथियां, आवेदन शुल्क, आयु सीमा, पदों की जानकारी, पात्रता और आधिकारिक लिंक दिए जाते हैं। आवेदन से पहले आधिकारिक वेबसाइट पर नवीनतम जानकारी ज़रूर जांचें।"
-            />
-          </p>
         </Container>
       </section>
 
@@ -68,20 +60,6 @@ export default async function HomePage() {
         </section>
       ) : null}
 
-      <section className="section-space" aria-labelledby="home-categories-heading">
-        <Container>
-          <HomeSectionHeading
-            id="home-categories-heading"
-            icon={<LayoutGrid className="h-[18px] w-[18px]" aria-hidden="true" />}
-            titleEn="Browse by Category"
-            titleHi="श्रेणी के अनुसार देखें"
-            href="/categories"
-            linkEn="All Categories"
-            linkHi="सभी श्रेणियां"
-          />
-          <HomeCategoryGrid />
-        </Container>
-      </section>
 
       <section className="pb-10 sm:pb-12" aria-label="Free online tools">
         <Container>

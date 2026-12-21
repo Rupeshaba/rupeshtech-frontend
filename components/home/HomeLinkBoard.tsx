@@ -10,11 +10,14 @@ const BOARD_ORDER = [
   'result',
   'admit-card',
   'answer-key',
-  'documents',
   'admission',
+  'syllabus',
+  'scholarship',
+  'sarkari-yojana',
+  'documents',
   '10th-iti-jobs',
   'outsourcing-jobs',
-  'syllabus',
+  'university',
 ];
 
 const HEADER_COLORS: Record<string, string> = {
@@ -27,6 +30,11 @@ const HEADER_COLORS: Record<string, string> = {
   '10th-iti-jobs': '#b45309',
   'outsourcing-jobs': '#6d28d9',
   syllabus: '#0f766e',
+  scholarship: '#a16207',
+  'sarkari-yojana': '#b91c1c',
+  university: '#0e7490',
+  career: '#db2777',
+  'current-affairs': '#059669',
 };
 
 export function HomeLinkBoard() {
