@@ -244,64 +244,44 @@ export default async function ArticlePage({
 
             {hasStructuredDetails ? (
               <div className="mt-8 flex flex-col gap-5">
-                {post.links?.length ? (
-                  <SectionCard
-                    title="Important Links"
-                    titleHi="जरूरी लिंक"
-                    icon={<ShieldCheck className="h-5 w-5" />}
-                    className="border-primary-200/80 dark:border-primary-500/30"
-                  >
-                    <ImportantLinks links={post.links} />
-                    {!status.hasOfficialLink ? (
-                      <p className="mt-3 flex items-start gap-2 text-xs leading-relaxed text-muted">
-                        <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                        <T
-                          en="Links marked unavailable are not active yet. We only enable official links after confirming they work."
-                          hi="उपलब्ध नहीं दिखाए गए लिंक अभी सक्रिय नहीं हैं। हम काम करने की पुष्टि के बाद ही आधिकारिक लिंक चालू करते हैं।"
-                        />
-                      </p>
-                    ) : null}
-                  </SectionCard>
-                ) : null}
-
                 {post.dates?.length ? (
-                  <SectionCard title="Important Dates" titleHi="महत्वपूर्ण तिथियां" icon={sectionIcons.dates}>
+                  <SectionCard title="Important Dates" titleHi="महत्वपूर्ण तिथियां" icon={sectionIcons.dates} tone="dates">
                     <KVTable rows={post.dates} />
                   </SectionCard>
                 ) : null}
 
                 {post.fee?.length ? (
-                  <SectionCard title="Application Fee" titleHi="आवेदन शुल्क" icon={sectionIcons.fee}>
+                  <SectionCard title="Application Fee" titleHi="आवेदन शुल्क" icon={sectionIcons.fee} tone="fee">
                     <KVTable rows={post.fee} />
                   </SectionCard>
                 ) : null}
 
                 {post.ageLimit?.length ? (
-                  <SectionCard title="Age Limit" titleHi="आयु सीमा" icon={sectionIcons.age}>
+                  <SectionCard title="Age Limit" titleHi="आयु सीमा" icon={sectionIcons.age} tone="age">
                     <KVTable rows={post.ageLimit} />
                   </SectionCard>
                 ) : null}
 
                 {post.vacancy?.length ? (
-                  <SectionCard title="Vacancy Details" titleHi="पदों का विवरण" icon={sectionIcons.vacancy}>
+                  <SectionCard title="Vacancy Details" titleHi="पदों का विवरण" icon={sectionIcons.vacancy} tone="vacancy">
                     <VacancyTable rows={post.vacancy} />
                   </SectionCard>
                 ) : null}
 
                 {post.eligibility?.length ? (
-                  <SectionCard title="Eligibility / Qualification" titleHi="पात्रता / योग्यता" icon={sectionIcons.vacancy}>
+                  <SectionCard title="Eligibility / Qualification" titleHi="पात्रता / योग्यता" icon={sectionIcons.vacancy} tone="eligibility">
                     <BPList items={post.eligibility} />
                   </SectionCard>
                 ) : null}
 
                 {post.selection?.length ? (
-                  <SectionCard title="Selection Process" titleHi="चयन प्रक्रिया" icon={sectionIcons.selection}>
+                  <SectionCard title="Selection Process" titleHi="चयन प्रक्रिया" icon={sectionIcons.selection} tone="selection">
                     <BPList items={post.selection} ordered />
                   </SectionCard>
                 ) : null}
 
                 {post.howToApply?.length ? (
-                  <SectionCard title="How to Apply Online" titleHi="ऑनलाइन आवेदन कैसे करें" icon={sectionIcons.dates}>
+                  <SectionCard title="How to Apply Online" titleHi="ऑनलाइन आवेदन कैसे करें" icon={sectionIcons.dates} tone="apply">
                     <BPList items={post.howToApply} ordered />
                   </SectionCard>
                 ) : null}
@@ -337,6 +317,44 @@ export default async function ArticlePage({
               </span>
             </p>
 
+            {post.links?.length ? (
+              <section className="mt-8 overflow-hidden rounded-card border border-primary-200/80 bg-gradient-to-br from-primary-50 via-surface to-accent-50/70 shadow-card dark:border-primary-500/25 dark:from-primary-500/10 dark:via-surface dark:to-accent-500/10">
+                <div className="flex items-center gap-3 border-b border-primary-100 bg-gradient-to-r from-primary-600 via-primary-500 to-accent-500 px-4 py-3.5 text-white dark:border-primary-500/25 sm:px-5">
+                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-white/15 ring-1 ring-white/25">
+                    <ShieldCheck className="h-5 w-5" aria-hidden="true" />
+                  </span>
+                  <div>
+                    <h2 className="font-display text-base font-extrabold tracking-tight sm:text-lg">
+                      <T en="Official Links" hi="आधिकारिक लिंक" />
+                    </h2>
+                    <p className="mt-0.5 text-xs font-medium text-white/80">
+                      <T en="Apply online, download notification and check official updates" hi="ऑनलाइन आवेदन करें, नोटिफिकेशन डाउनलोड करें और आधिकारिक अपडेट देखें" />
+                    </p>
+                  </div>
+                </div>
+                <div className="p-4 sm:p-5">
+                  <ImportantLinks links={post.links} />
+                  {!status.hasOfficialLink ? (
+                    <p className="mt-3 flex items-start gap-2 rounded-btn bg-warning-50 px-3 py-2.5 text-xs leading-relaxed text-warning-800 dark:bg-warning-500/10 dark:text-warning-200">
+                      <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                      <T
+                        en="Links marked unavailable are not active yet. We only enable official links after confirming they work."
+                        hi="उपलब्ध नहीं दिखाए गए लिंक अभी सक्रिय नहीं हैं। हम काम करने की पुष्टि के बाद ही आधिकारिक लिंक चालू करते हैं।"
+                      />
+                    </p>
+                  ) : (
+                    <p className="mt-3 flex items-start gap-2 text-xs leading-relaxed text-muted">
+                      <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                      <T
+                        en="Always confirm dates, fees and eligibility on the official website before applying."
+                        hi="आवेदन से पहले तिथि, शुल्क और योग्यता आधिकारिक वेबसाइट पर जरूर जांचें।"
+                      />
+                    </p>
+                  )}
+                </div>
+              </section>
+            ) : null}
+
             <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
               <Link
                 href={`/${post.category}`}
@@ -358,16 +376,6 @@ export default async function ArticlePage({
             {headings.length > 0 ? (
               <div className="surface pointer-events-auto hidden p-4 lg:block">
                 <TocList headings={headings} />
-              </div>
-            ) : null}
-
-            {post.links?.length ? (
-              <div className="surface p-4">
-                <h2 className="mb-3 flex items-center gap-2 text-sm font-bold text-navy dark:text-text">
-                  <ShieldCheck className="h-4 w-4 text-primary-600 dark:text-primary-300" aria-hidden="true" />
-                  <T en="Quick Links" hi="क्विक लिंक्स" />
-                </h2>
-                <ImportantLinks links={post.links} layout="stack" />
               </div>
             ) : null}
 
