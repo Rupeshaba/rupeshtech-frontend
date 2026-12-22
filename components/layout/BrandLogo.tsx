@@ -31,8 +31,6 @@ export function BrandMark({ className = 'h-5 w-5' }: { className?: string }) {
 }
 
 export function BrandLogo({
-  subtitle = true,
-  tone = 'auto',
   className = '',
   logoUrl = '',
 }: {
@@ -41,28 +39,15 @@ export function BrandLogo({
   className?: string;
   logoUrl?: string;
 }) {
-  const word = tone === 'onDark' ? 'text-white' : 'text-navy dark:text-white';
-  const tech = tone === 'onDark' ? 'text-primary-300' : 'text-primary-600 dark:text-primary-300';
-  const sub = tone === 'onDark' ? 'text-white/70' : 'text-muted';
   return (
-    <span className={`flex items-center gap-2.5 ${className}`}>
+    <span className={`flex items-center ${className}`}>
       {logoUrl ? (
-        <img src={logoUrl} alt="" className="h-9 w-auto max-w-[150px] shrink-0 object-contain sm:h-10 sm:max-w-[180px]" />
+        <img src={logoUrl} alt="Rupesh Tech" className="h-9 w-auto max-w-[170px] shrink-0 object-contain sm:h-10 sm:max-w-[210px]" />
       ) : (
         <span className="grid h-9 w-9 shrink-0 place-items-center rounded-[11px] bg-primary-600 text-white shadow-sm ring-1 ring-primary-700/20">
           <BrandMark className="h-5 w-5" />
         </span>
       )}
-      <span className="leading-none">
-        <span className={`block font-display text-[1.05rem] font-extrabold tracking-tight sm:text-[1.15rem] ${word}`}>
-          Rupesh <span className={tech}>Tech</span>
-        </span>
-        {subtitle ? (
-          <span className={`mt-1.5 hidden text-[0.56rem] font-semibold uppercase tracking-[0.14em] min-[380px]:block ${sub}`}>
-            Sarkari Jobs | Results | Tools
-          </span>
-        ) : null}
-      </span>
     </span>
   );
 }

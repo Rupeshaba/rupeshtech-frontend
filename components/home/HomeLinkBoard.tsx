@@ -80,7 +80,7 @@ export function HomeLinkBoard() {
                         <T en={post.title} hi={post.titleHi} />
                       </span>
                       {post.badge === 'new' ? (
-                        <span className="mt-0.5 shrink-0 rounded-sm bg-danger-100 px-1 py-0.5 text-[9px] font-extrabold uppercase leading-none text-danger-700 dark:bg-danger-500/15 dark:text-danger-300">
+                        <span className="new-blink mt-0.5 shrink-0 rounded-sm bg-[#c80000] px-1 py-0.5 text-[9px] font-extrabold uppercase leading-none text-white">
                           <T en="New" hi="नया" />
                         </span>
                       ) : null}

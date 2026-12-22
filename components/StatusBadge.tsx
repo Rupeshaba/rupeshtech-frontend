@@ -3,7 +3,7 @@ import { T } from '@/components/i18n/T';
 import type { PostBadge } from '@/lib/types';
 
 const classes: Record<PostBadge, string> = {
-  new: 'bg-gradient-to-r from-primary-600 via-primary-500 to-accent-500 text-white',
+  new: 'bg-[#c80000] text-white new-blink',
   out: 'bg-success-600 text-white',
   'last-date': 'bg-danger-500 text-white',
   extended: 'bg-warning-500 text-white',
@@ -32,7 +32,7 @@ export function StatusBadge({ badge }: { badge?: PostBadge }) {
 export function FreshBadge({ className = '' }: { className?: string }) {
   return (
     <span
-      className={`inline-flex items-center gap-1 rounded-pill border border-primary-200/80 bg-primary-50 px-2.5 py-0.5 text-[0.65rem] font-extrabold uppercase leading-5 tracking-wide text-primary-700 shadow-sm dark:border-primary-500/30 dark:bg-primary-500/15 dark:text-primary-200 ${className}`}
+      className={`new-blink inline-flex items-center gap-1 rounded-full bg-[#c80000] px-2.5 py-0.5 text-[0.65rem] font-extrabold uppercase leading-5 tracking-wide text-white shadow-sm ${className}`}
     >
       <Sparkles className="h-3 w-3" aria-hidden="true" />
       <T en="New" hi="नया" />

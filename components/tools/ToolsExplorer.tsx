@@ -70,9 +70,11 @@ export function ToolsExplorer({ initialGroup = 'all' }: { initialGroup?: string 
   return (
     <div>
       <div className="mb-5 flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
-        <div className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 pb-1 lg:flex-wrap lg:overflow-visible" role="tablist" aria-label={t('Tool categories', 'टूल श्रेणियां')}>
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:flex lg:flex-wrap" role="tablist" aria-label={t('Tool categories', 'टूल श्रेणियां')}>
           {tabs.map((tab) => {
             const active = group === tab.value;
+            const colors: Record<string,string> = { all:'#1d4ed8', pdf:'#dc2626', image:'#7c3aed', form:'#059669', calc:'#c2410c' };
+            const color = colors[tab.value] ?? '#334155';
             return (
               <button
                 key={tab.value}
@@ -80,20 +82,11 @@ export function ToolsExplorer({ initialGroup = 'all' }: { initialGroup?: string 
                 role="tab"
                 aria-selected={active}
                 onClick={() => setGroup(tab.value)}
-                className={`inline-flex shrink-0 items-center gap-1.5 rounded-pill px-4 py-2 text-xs font-bold transition-colors sm:text-sm ${
-                  active
-                    ? 'bg-primary-600 text-white shadow-sm'
-                    : 'border border-border bg-surface text-text-soft hover:border-primary-200 hover:bg-primary-50 hover:text-primary-700 dark:hover:bg-primary-500/10 dark:hover:text-primary-200'
-                }`}
+                style={{ backgroundColor: color }}
+                className={`flex min-h-10 items-center justify-between gap-2 rounded-md px-3 py-2 text-left text-white shadow-sm ring-1 ring-black/10 transition hover:brightness-110 ${active ? 'ring-2 ring-gold-400 brightness-110' : 'opacity-95'}`}
               >
-                {t(tab.en, tab.hi)}
-                <span
-                  className={`rounded-pill px-1.5 py-0.5 text-[0.65rem] font-bold ${
-                    active ? 'bg-white/20 text-white' : 'bg-surface-2 text-muted'
-                  }`}
-                >
-                  {counts[tab.value]}
-                </span>
+                <span className="min-w-0 truncate text-[11px] font-extrabold uppercase tracking-wide sm:text-xs">{t(tab.en, tab.hi)}</span>
+                <span className="inline-flex min-w-[1.25rem] items-center justify-center rounded bg-white/20 px-1.5 py-0.5 text-[10px] font-bold">{counts[tab.value]}</span>
               </button>
             );
           })}

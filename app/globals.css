@@ -401,3 +401,7 @@ button:disabled:active, [aria-disabled="true"]:active {
     scroll-behavior: auto !important;
   }
 }
+
+
+@keyframes new-blink{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.25;transform:scale(.96)}}
+.new-blink{animation:new-blink 1s ease-in-out infinite;}

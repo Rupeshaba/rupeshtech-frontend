@@ -98,34 +98,32 @@ export function PostCard({ post, highlight = '' }: { post: Post; highlight?: str
   return (
     <Link
       href={href}
-      className={`card-quiet group flex flex-col bg-surface p-4 hover:-translate-y-0.5 hover:border-primary-200 hover:shadow-card-hover dark:hover:border-primary-500/30 sm:p-5 ${
+      className={`card-quiet group flex flex-col overflow-hidden bg-surface p-3 hover:-translate-y-0.5 hover:border-primary-200 hover:shadow-card-hover dark:hover:border-primary-500/30 sm:p-4 ${
         isNew ? 'border-primary-200 dark:border-primary-500/40' : ''
       }`}
     >
-      <div className="flex items-start gap-3">
-        <OrgEmblem post={post} className="h-11 w-11" />
+      <div className="flex items-start gap-2.5 sm:gap-3">
+        <OrgEmblem post={post} className="h-10 w-10 shrink-0 sm:h-11 sm:w-11" />
         <div className="min-w-0 flex-1">
-          <div className="flex items-center justify-between gap-2">
-            <div className="flex min-w-0 flex-wrap items-center gap-1.5">
-              <StatusBadge badge={post.badge} />
-              {isNew && post.badge !== 'new' ? <FreshBadge /> : null}
-              {cat ? (
-                <span className="hidden items-center gap-1 truncate text-[11px] font-semibold text-muted min-[380px]:inline-flex">
-                  <CategoryIcon name={cat.icon} className="h-3.5 w-3.5 shrink-0" style={{ color: accent }} />
-                  <T en={cat.en} hi={cat.hi} />
-                </span>
-              ) : null}
-            </div>
-            <span className="inline-flex shrink-0 items-center gap-1 text-[11px] font-medium text-muted tabular-nums">
+          <div className="flex flex-wrap items-center gap-1.5">
+            <StatusBadge badge={post.badge} />
+            {isNew && post.badge !== 'new' ? <FreshBadge /> : null}
+            {cat ? (
+              <span className="inline-flex max-w-full items-center gap-1 truncate text-[10px] font-semibold text-muted sm:text-[11px]">
+                <CategoryIcon name={cat.icon} className="h-3.5 w-3.5 shrink-0" style={{ color: accent }} />
+                <span className="truncate"><T en={cat.en} hi={cat.hi} /></span>
+              </span>
+            ) : null}
+            <span className="ml-auto inline-flex items-center gap-1 text-[10px] font-medium text-muted tabular-nums sm:text-[11px]">
               <CalendarDays className="h-3.5 w-3.5" aria-hidden="true" />
               {formatDate(post.publishedAt)}
             </span>
           </div>
 
-          <h3 className="mt-1.5 line-clamp-2 text-[15px] font-bold leading-snug text-navy transition-colors group-hover:text-primary-700 dark:text-text dark:group-hover:text-primary-300 sm:text-base">
+          <h3 className="mt-1.5 line-clamp-2 text-[14px] font-bold leading-snug text-navy transition-colors group-hover:text-primary-700 dark:text-text dark:group-hover:text-primary-300 sm:text-base">
             {highlight ? highlightText(lang === 'hi' && post.titleHi ? post.titleHi : post.title, highlight) : <T en={post.title} hi={post.titleHi} />}
           </h3>
-          <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-muted sm:text-[13px]">
+          <p className="mt-1 line-clamp-2 text-[12px] leading-relaxed text-muted sm:text-[13px]">
             {highlight ? highlightText(lang === 'hi' && post.excerptHi ? post.excerptHi : post.excerpt, highlight) : <T en={post.excerpt} hi={post.excerptHi} />}
           </p>
         </div>
