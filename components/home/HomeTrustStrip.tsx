@@ -33,7 +33,7 @@ export function HomeTrustStrip() {
   return (
     <section aria-label="How Rupesh Tech checks updates">
       <Container>
-        <div className="grid gap-3 md:grid-cols-3">
+        <div className="grid grid-cols-1 gap-3 md:grid-cols-3">
           {items.map(({ key, Icon, en, hi, dEn, dHi }) => (
             <div key={key} className="card-quiet flex items-start gap-3.5 p-4 sm:p-5">
               <span className="grid h-10 w-10 shrink-0 place-items-center rounded-[10px] bg-primary-50 text-primary-700 dark:bg-primary-500/15 dark:text-primary-200">

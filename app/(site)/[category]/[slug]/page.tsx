@@ -124,7 +124,7 @@ export default async function ArticlePage({
       </section>
 
       <Container className="py-3 sm:py-4">
-        <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_290px]">
+        <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,1fr)_290px]">
           <article className="min-w-0">
             {status.expired ? (
               <div
@@ -290,7 +290,7 @@ export default async function ArticlePage({
             </div>
           </article>
 
-          <aside className="space-y-4 lg:sticky lg:top-24 lg:self-start">
+          <aside className="min-w-0 space-y-4 lg:sticky lg:top-24 lg:self-start">
             {headings.length > 0 ? (
               <div className="surface pointer-events-auto hidden p-3 lg:block">
                 <TocList headings={headings} />
@@ -318,7 +318,7 @@ export default async function ArticlePage({
               <ListTree className="h-5 w-5 text-primary-600 dark:text-primary-300" aria-hidden="true" />
               <T en="You May Also Like" hi="ये भी देखें" />
             </h2>
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {related.map((p) => (
                 <Link
                   key={p.slug}

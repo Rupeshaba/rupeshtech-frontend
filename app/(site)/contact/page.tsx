@@ -39,7 +39,7 @@ export default async function ContactPage() {
       />
 
       <Container className="py-6 sm:py-8">
-        <div className="grid gap-5 lg:grid-cols-2">
+        <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
           <div className="surface p-6">
             <span className="grid h-12 w-12 place-items-center rounded-[11px] bg-primary-600 text-white shadow-sm">
               <Mail className="h-6 w-6" aria-hidden="true" />

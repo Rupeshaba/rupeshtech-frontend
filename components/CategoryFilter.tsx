@@ -135,7 +135,7 @@ export function CategoryFilter({
   return (
     <div className="relative">
       {/* Sticky search + status tabs */}
-      <div className="sticky top-[4.25rem] z-20 -mt-9 rounded-card border border-border bg-surface/95 p-2.5 shadow-card backdrop-blur sm:-mt-11">
+      <div className="sticky top-[3.75rem] z-20 rounded-lg border border-border bg-surface/95 p-2.5 shadow-sm backdrop-blur sm:top-[4.25rem]">
         <form method="get" action={base} role="search" className="flex items-center gap-2">
           {state.type !== 'all' ? <input type="hidden" name="type" value={state.type} /> : null}
           {state.status !== 'all' ? <input type="hidden" name="status" value={state.status} /> : null}
@@ -143,20 +143,17 @@ export function CategoryFilter({
           {state.state ? <input type="hidden" name="state" value={state.state} /> : null}
           {state.sort !== 'latest' ? <input type="hidden" name="sort" value={state.sort} /> : null}
           <div className="relative min-w-0 flex-1">
-            <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" aria-hidden="true" />
+            <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" aria-hidden="true" />
             <input
               type="search"
               name="q"
               defaultValue={state.q}
-              placeholder="Search by job title, organization or post..."
+              placeholder="Search post / organization..."
               aria-label="Search this category"
-              className="h-11 w-full rounded-btn border border-border bg-surface-2 pl-10 pr-3 text-sm text-text outline-none transition-colors placeholder:text-muted focus:border-primary-400 focus:bg-surface focus:ring-2 focus:ring-primary-100 dark:focus:ring-primary-500/20"
+              className="h-10 w-full rounded-md border border-border bg-surface-2 pl-9 pr-3 text-[13px] text-text outline-none transition-colors placeholder:text-muted focus:border-primary-400 focus:bg-surface focus:ring-2 focus:ring-primary-100 dark:focus:ring-primary-500/20"
             />
           </div>
-          <button
-            type="submit"
-            className="inline-flex h-11 shrink-0 items-center justify-center gap-1.5 rounded-btn bg-primary-600 px-4 text-sm font-bold text-white transition-colors hover:bg-primary-700 sm:px-5"
-          >
+          <button type="submit" className="inline-flex h-10 shrink-0 items-center justify-center rounded-md bg-primary-600 px-3 text-[13px] font-bold text-white transition-colors hover:bg-primary-700 sm:px-4">
             <Search className="h-4 w-4 sm:hidden" aria-hidden="true" />
             <span className="hidden sm:inline">Search</span>
           </button>
@@ -183,42 +180,22 @@ export function CategoryFilter({
         </nav>
       </div>
 
-      {/* Type chips + sort */}
-      <div className="mt-4 flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
-        <div className="no-scrollbar flex gap-2 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible">
-          <Link
-            href={href({ type: 'all', page: 1 })}
-            aria-current={state.type === 'all' ? 'true' : undefined}
-            className={`inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-pill px-3.5 text-xs font-semibold transition-colors ${
-              state.type === 'all'
-                ? 'bg-primary-600 text-white'
-                : 'border border-border bg-surface text-text-soft hover:bg-surface-2 hover:text-text'
-            }`}
-          >
-            <T en="All" hi="सभी" />
-            <span className="text-[11px] opacity-70 tabular-nums">{typeCounts.all}</span>
+      <div className="mt-3 flex flex-col gap-2.5">
+        <div className="no-scrollbar flex gap-2 overflow-x-auto pb-1">
+          <Link href={href({ type: 'all', page: 1 })} aria-current={state.type === 'all' ? 'true' : undefined} className={`inline-flex min-h-9 shrink-0 items-center gap-1.5 rounded-full px-3 text-[11px] font-semibold transition-colors ${state.type === 'all' ? 'bg-primary-600 text-white' : 'border border-border bg-surface text-text-soft hover:bg-surface-2 hover:text-text'}`}>
+            <T en="All" hi="सभी" /> <span className="opacity-70 tabular-nums">{typeCounts.all}</span>
           </Link>
           {jobTypes.map((jt) => {
             const active = state.type === jt.value;
             return (
-              <Link
-                key={jt.value}
-                href={href({ type: jt.value, page: 1 })}
-                aria-current={active ? 'true' : undefined}
-                className={`inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-pill px-3.5 text-xs font-semibold transition-colors ${
-                  active
-                    ? 'bg-primary-600 text-white'
-                    : 'border border-border bg-surface text-text-soft hover:bg-surface-2 hover:text-text'
-                }`}
-              >
-                <T en={jt.en} hi={jt.hi} />
-                <span className="text-[11px] opacity-70 tabular-nums">{typeCounts[jt.value]}</span>
+              <Link key={jt.value} href={href({ type: jt.value, page: 1 })} aria-current={active ? 'true' : undefined} className={`inline-flex min-h-9 shrink-0 items-center gap-1.5 rounded-full px-3 text-[11px] font-semibold transition-colors ${active ? 'bg-primary-600 text-white' : 'border border-border bg-surface text-text-soft hover:bg-surface-2 hover:text-text'}`}>
+                <T en={jt.en} hi={jt.hi} /> <span className="opacity-70 tabular-nums">{typeCounts[jt.value]}</span>
               </Link>
             );
           })}
         </div>
 
-        <div className="flex shrink-0 flex-wrap items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <span className="text-xs font-medium text-muted">Sort:</span>
           {(
             [
@@ -247,7 +224,7 @@ export function CategoryFilter({
                 More filters
                 <ChevronDown className="h-3.5 w-3.5 transition-transform group-open:rotate-180" aria-hidden="true" />
               </summary>
-              <div className="absolute right-0 z-30 mt-2 w-[min(22rem,calc(100vw-2rem))] space-y-4 rounded-card border border-border bg-surface p-4 shadow-card-strong">
+              <div className="absolute right-0 z-30 mt-2 w-[min(20rem,calc(100vw-2rem))] space-y-4 rounded-lg border border-border bg-surface p-3 shadow-card-strong sm:p-4">
                 {qualifications.length > 1 ? (
                   <div>
                     <p className="mb-2 text-[11px] font-bold uppercase tracking-wider text-muted">Qualification</p>
@@ -320,10 +297,10 @@ export function CategoryFilter({
       </div>
 
       {/* Results */}
-      <div className="mt-5">
+      <div className="mt-4">
         {paginated.length ? (
           <>
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {paginated.map((p) => (
                 <PostCard key={p.slug} post={p} />
               ))}

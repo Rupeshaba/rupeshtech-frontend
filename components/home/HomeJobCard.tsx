@@ -81,7 +81,6 @@ export function HomeJobCard({ post }: { post: Post }) {
       : null,
   ].filter((f): f is NonNullable<typeof f> => Boolean(f));
 
-  const factCols = facts.length === 1 ? 'grid-cols-1' : facts.length === 2 ? 'grid-cols-2' : 'grid-cols-3';
 
   return (
     <Link
@@ -90,26 +89,24 @@ export function HomeJobCard({ post }: { post: Post }) {
         isNew ? 'border-primary-200 dark:border-primary-500/40' : ''
       }`}
     >
-      <div className="flex items-start gap-3">
-        <OrgEmblem post={post} className="h-10 w-10 sm:h-11 sm:w-11" />
+      <div className="flex items-start gap-2.5 sm:gap-3">
+        <OrgEmblem post={post} className="h-10 w-10 shrink-0 sm:h-11 sm:w-11" />
         <div className="min-w-0 flex-1">
-          <div className="flex items-start justify-between gap-2">
+          <div className="flex flex-wrap items-center gap-1.5">
             {post.organization ? (
-              <p className="line-clamp-2 min-w-0 text-xs font-semibold leading-snug text-primary-700 dark:text-primary-300">
+              <p className="line-clamp-2 min-w-0 text-[11px] font-semibold leading-snug text-primary-700 dark:text-primary-300 sm:text-xs">
                 {post.organization}
               </p>
-            ) : (
-              <span className="min-w-0" />
-            )}
-            <span className="flex shrink-0 flex-wrap items-center justify-end gap-1.5">
+            ) : null}
+            <span className="ml-auto flex flex-wrap items-center gap-1.5">
               <StatusBadge badge={post.badge} />
               {isNew && post.badge !== 'new' ? <FreshBadge /> : null}
             </span>
           </div>
-          <h3 className="mt-1 line-clamp-2 text-[15px] font-bold leading-snug tracking-tight text-navy transition-colors group-hover:text-primary-700 dark:text-text dark:group-hover:text-primary-300 sm:text-base">
+          <h3 className="mt-1 line-clamp-2 text-[14px] font-bold leading-snug tracking-tight text-navy transition-colors group-hover:text-primary-700 dark:text-text dark:group-hover:text-primary-300 sm:text-base">
             <T en={post.title} hi={post.titleHi} />
           </h3>
-          <p className="mt-1.5 flex flex-wrap items-center gap-x-1.5 text-xs leading-snug text-muted tabular-nums">
+          <p className="mt-1.5 flex flex-wrap items-center gap-x-1.5 text-[11px] leading-snug text-muted tabular-nums sm:text-xs">
             <CalendarDays className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
             <T en="Published:" hi="जारी:" /> {formatDate(post.publishedAt)}
           </p>
@@ -117,27 +114,25 @@ export function HomeJobCard({ post }: { post: Post }) {
       </div>
 
       {facts.length ? (
-        <div className={`mt-4 grid ${factCols} gap-2 rounded-[10px] border border-border bg-surface-2/60 p-2.5`}>
+        <div className="mt-3 grid gap-2 rounded-lg border border-border bg-surface-2/60 p-2.5 sm:grid-cols-3 sm:gap-0 sm:divide-x sm:divide-border sm:px-0 sm:py-2.5">
           {facts.map(({ key, Icon, value, labelEn, labelHi }) => (
-            <div key={key} className="flex min-w-0 flex-col justify-center">
-              <span className="flex flex-wrap items-center gap-1 text-xs font-bold leading-tight text-navy dark:text-text sm:text-[13px]">
+            <div key={key} className="flex min-w-0 items-center justify-between gap-2 sm:flex-col sm:items-start sm:justify-start sm:px-2.5">
+              <span className="flex min-w-0 items-center gap-1.5 text-[11px] font-bold text-navy dark:text-text sm:text-xs">
                 <Icon className="h-3.5 w-3.5 shrink-0 text-primary-600 dark:text-primary-300" aria-hidden="true" />
-                <span className="break-words tabular-nums">{value}</span>
+                <span className="truncate tabular-nums">{value}</span>
               </span>
-              <span className="mt-1 block text-[11px] font-medium leading-tight text-muted">
-                <T en={labelEn} hi={labelHi} />
-              </span>
+              <span className="shrink-0 text-[10px] font-medium text-muted"><T en={labelEn} hi={labelHi} /></span>
             </div>
           ))}
         </div>
       ) : null}
 
-      <div className="mt-auto flex items-center justify-between gap-2 border-t border-border pt-3.5">
-        <span className={`inline-flex min-w-0 items-center gap-1.5 rounded-pill border px-2.5 py-1.5 text-[11px] font-bold leading-none ${displayStatus.tone}`}>
+      <div className="mt-auto flex items-center justify-between gap-2 border-t border-border pt-3">
+        <span className={`inline-flex min-w-0 items-center gap-1 rounded-full px-2.5 py-1 text-[10px] font-bold sm:text-[11px] ${displayStatus.tone}`}>
           <displayStatus.Icon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
           <span className="truncate">{displayStatus.label}</span>
         </span>
-        <span className="inline-flex min-h-10 shrink-0 items-center gap-1 rounded-btn px-2 text-xs font-bold text-primary-700 transition-colors group-hover:text-primary-800 dark:text-primary-300">
+        <span className="inline-flex shrink-0 items-center gap-1 text-[11px] font-bold text-primary-700 transition-colors group-hover:text-primary-800 dark:text-primary-300 sm:text-xs">
           <T en="View Details" hi="विवरण देखें" />
           <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
         </span>

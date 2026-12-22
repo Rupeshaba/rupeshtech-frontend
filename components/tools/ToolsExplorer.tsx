@@ -98,7 +98,7 @@ export function ToolsExplorer({ initialGroup = 'all' }: { initialGroup?: string 
             value={q}
             onChange={(e) => setQ(e.target.value)}
             placeholder={t('Search tools...', 'टूल्स खोजें...')}
-            className="h-11 w-full rounded-pill border border-border bg-surface pl-10 pr-4 text-sm text-text outline-none transition-colors placeholder:text-muted focus:border-primary-500 focus:ring-2 focus:ring-primary-100 dark:focus:ring-primary-500/20"
+            className="h-10 w-full rounded-md border border-border bg-surface pl-10 pr-4 text-[13px] text-text outline-none transition-colors placeholder:text-muted focus:border-primary-500 focus:ring-2 focus:ring-primary-100 dark:focus:ring-primary-500/20"
             aria-label={t('Search tools', 'टूल्स खोजें')}
           />
         </div>
@@ -144,7 +144,7 @@ export function ToolsExplorer({ initialGroup = 'all' }: { initialGroup?: string 
       </div>
 
       {filtered.length ? (
-        <div className="grid gap-3.5 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
           {filtered.map((tool) => {
             const g = getToolGroup(tool.slug, tool.category);
             const meta = toolGroups[g];

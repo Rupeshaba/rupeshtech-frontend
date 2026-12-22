@@ -162,7 +162,7 @@ export default async function SearchPage({
             ) : null}
 
             {results.length ? (
-              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 {results.map((p) => (
                   <PostCard key={p.slug} post={p} highlight={query} />
                 ))}
@@ -175,7 +175,7 @@ export default async function SearchPage({
                   <Wrench className="h-4 w-4 text-primary-600 dark:text-primary-300" aria-hidden="true" />
                   <T en="Matching tools" hi="मिलते-जुलते टूल्स" />
                 </h2>
-                <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
                   {toolResults.map((tool) => (
                     <Link
                       key={tool.slug}

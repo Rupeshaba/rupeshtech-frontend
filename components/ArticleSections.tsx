@@ -99,43 +99,27 @@ export function SectionCard({
 }) {
   const style = sectionToneStyles[tone];
   return (
-    <section
-      style={order !== undefined ? { order } : undefined}
-      className={`surface overflow-hidden border ${style.card} ${className}`}
-    >
-      <div className={`flex items-center gap-3 px-4 py-3 sm:px-5 ${style.header}`}>
-        {icon && (
-          <span className={`grid h-8 w-8 shrink-0 place-items-center rounded-lg ring-1 [&>svg]:h-[17px] [&>svg]:w-[17px] ${style.icon}`}>
-            {icon}
-          </span>
-        )}
-        <h2 className={`font-display text-base font-extrabold tracking-tight ${style.title}`}>
-          <T en={title} hi={titleHi} />
-        </h2>
+    <section style={order !== undefined ? { order } : undefined} className={`surface overflow-hidden border ${style.card} ${className}`}>
+      <div className={`flex items-center gap-2 px-3 py-2.5 sm:gap-3 sm:px-5 sm:py-3 ${style.header}`}>
+        {icon ? <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-md ring-1 sm:h-8 sm:w-8 sm:rounded-lg [&>svg]:h-4 [&>svg]:w-4 sm:[&>svg]:h-[17px] sm:[&>svg]:w-[17px] ${style.icon}`}>{icon}</span> : null}
+        <h2 className={`min-w-0 font-display text-[15px] font-extrabold leading-snug tracking-tight sm:text-base ${style.title}`}><T en={title} hi={titleHi} /></h2>
       </div>
-      <div className="p-4 sm:p-5">{children}</div>
+      <div className="p-3 sm:p-5">{children}</div>
     </section>
   );
 }
 
 export function KVTable({ rows }: { rows: KV[] }) {
   return (
-    <div className="overflow-hidden rounded-btn border border-border">
-      <table className="w-full text-sm">
+    <div className="min-w-0 max-w-full overflow-hidden rounded-md border border-border">
+      <table className="w-full text-[13px] sm:text-sm">
         <tbody>
           {rows.map((r, i) => (
-            <tr
-              key={r.label}
-              className={
-                i % 2 === 0
-                  ? 'bg-surface'
-                  : 'bg-surface-2/40'
-              }
-            >
-              <th className="w-1/2 border-r border-border px-4 py-3 text-left font-semibold text-text-soft">
+            <tr key={r.label} className={i % 2 === 0 ? 'bg-surface' : 'bg-surface-2/40'}>
+              <th className="w-[42%] border-r border-border px-2.5 py-2.5 text-left align-top font-semibold text-text-soft sm:w-1/2 sm:px-4 sm:py-3">
                 {r.label}
               </th>
-              <td className="px-4 py-3 font-medium text-text">{r.value}</td>
+              <td className="px-2.5 py-2.5 align-top font-medium text-text break-words sm:px-4 sm:py-3">{r.value}</td>
             </tr>
           ))}
         </tbody>
@@ -146,28 +130,21 @@ export function KVTable({ rows }: { rows: KV[] }) {
 
 export function VacancyTable({ rows }: { rows: VacancyRow[] }) {
   return (
-    <div className="overflow-x-auto rounded-btn border border-border">
-      <table className="w-full min-w-[480px] text-sm">
+    <div className="min-w-0 max-w-full overflow-x-auto rounded-md border border-border">
+      <table className="w-full min-w-[400px] table-fixed text-[13px] sm:min-w-[480px] sm:text-sm">
         <thead>
-          <tr className="bg-surface-2/40 text-left text-[0.7rem] font-bold uppercase tracking-wider text-muted">
-            <th className="px-4 py-2.5"><T en="Post" hi="पद" /></th>
-            <th className="px-4 py-2.5"><T en="Posts" hi="पद संख्या" /></th>
-            <th className="px-4 py-2.5"><T en="Qualification" hi="योग्यता" /></th>
+          <tr className="bg-surface-2/40 text-left text-[0.68rem] font-bold uppercase tracking-wider text-muted sm:text-[0.7rem]">
+            <th className="w-[42%] px-2.5 py-2 sm:px-4 sm:py-2.5"><T en="Post" hi="पद" /></th>
+            <th className="w-[16%] px-2.5 py-2 sm:px-4 sm:py-2.5"><T en="Posts" hi="पद संख्या" /></th>
+            <th className="px-2.5 py-2 sm:px-4 sm:py-2.5"><T en="Qualification" hi="योग्यता" /></th>
           </tr>
         </thead>
         <tbody>
           {rows.map((r, i) => (
-            <tr
-              key={r.post}
-              className={
-                i % 2 === 0
-                  ? 'bg-surface'
-                  : 'bg-surface-2/40'
-              }
-            >
-              <td className="px-4 py-2.5 font-semibold text-text">{r.post}</td>
-              <td className="px-4 py-2.5 font-bold text-primary-600 dark:text-primary-300">{r.total}</td>
-              <td className="px-4 py-2.5 text-muted">{r.eligibility}</td>
+            <tr key={r.post} className={i % 2 === 0 ? 'bg-surface' : 'bg-surface-2/40'}>
+              <td className="px-2.5 py-2 font-semibold text-text sm:px-4 sm:py-2.5">{r.post}</td>
+              <td className="px-2.5 py-2 font-bold text-primary-600 dark:text-primary-300 sm:px-4 sm:py-2.5">{r.total}</td>
+              <td className="px-2.5 py-2 text-muted sm:px-4 sm:py-2.5">{r.eligibility}</td>
             </tr>
           ))}
         </tbody>
@@ -259,7 +236,7 @@ export function ImportantLinks({
   layout?: 'grid' | 'stack';
 }) {
   return (
-    <div className={layout === 'grid' ? 'grid gap-2.5 sm:grid-cols-2' : 'space-y-2'}>
+    <div className={layout === 'grid' ? 'grid grid-cols-1 gap-2.5 sm:grid-cols-2' : 'space-y-2'}>
       {links.map((l) => (
         <OfficialLinkItem key={l.label} link={l} stacked={layout === 'stack'} />
       ))}

@@ -66,7 +66,7 @@ export function ToolLayout({ tool, children }: { tool: ToolMeta; children: React
       </section>
 
       <Container className="py-6 sm:py-8">
-        <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_320px]">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1fr)_320px]">
           <div className="min-w-0">
             <div className="surface p-4 sm:p-6">{children}</div>
 

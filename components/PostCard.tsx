@@ -130,45 +130,37 @@ export function PostCard({ post, highlight = '' }: { post: Post; highlight?: str
       </div>
 
       {hasFacts ? (
-        <div className="mt-4 grid grid-cols-3 divide-x divide-border rounded-[10px] border border-border bg-surface-2/60 py-2.5">
-          <div className="flex min-w-0 flex-col px-2.5">
-            <span className="flex items-center gap-1.5 text-xs font-bold text-navy dark:text-text">
+        <div className="mt-3 grid gap-2 rounded-lg border border-border bg-surface-2/60 p-2.5 sm:grid-cols-3 sm:gap-0 sm:divide-x sm:divide-border sm:px-0 sm:py-2.5">
+          <div className="flex min-w-0 items-center justify-between gap-2 sm:flex-col sm:items-start sm:justify-start sm:px-2.5">
+            <span className="flex items-center gap-1.5 text-[11px] font-bold text-navy dark:text-text sm:text-xs">
               <Users className="h-3.5 w-3.5 shrink-0 text-primary-600 dark:text-primary-300" aria-hidden="true" />
               <span className="truncate tabular-nums">{post.totalPosts ?? '—'}</span>
             </span>
-            <span className="mt-0.5 text-[10px] font-medium text-muted">
-              <T en="Vacancies" hi="पद" />
-            </span>
+            <span className="text-[10px] font-medium text-muted"><T en="Vacancies" hi="पद" /></span>
           </div>
-          <div className="flex min-w-0 flex-col px-2.5">
-            <span className="flex items-center gap-1.5 text-xs font-bold text-navy dark:text-text">
+          <div className="flex min-w-0 items-center justify-between gap-2 sm:flex-col sm:items-start sm:justify-start sm:px-2.5">
+            <span className="flex min-w-0 items-center gap-1.5 text-[11px] font-bold text-navy dark:text-text sm:text-xs">
               <GraduationCap className="h-3.5 w-3.5 shrink-0 text-primary-600 dark:text-primary-300" aria-hidden="true" />
               <span className="truncate">{post.qualification?.[0] ?? '—'}</span>
             </span>
-            <span className="mt-0.5 text-[10px] font-medium text-muted">
-              <T en="Qualification" hi="योग्यता" />
-            </span>
+            <span className="shrink-0 text-[10px] font-medium text-muted"><T en="Qualification" hi="योग्यता" /></span>
           </div>
-          <div className="flex min-w-0 flex-col px-2.5">
-            <span className="flex items-center gap-1.5 text-xs font-bold text-navy dark:text-text">
+          <div className="flex min-w-0 items-center justify-between gap-2 sm:flex-col sm:items-start sm:justify-start sm:px-2.5">
+            <span className="flex items-center gap-1.5 text-[11px] font-bold text-navy dark:text-text sm:text-xs">
               <Clock className="h-3.5 w-3.5 shrink-0 text-primary-600 dark:text-primary-300" aria-hidden="true" />
-              <span className="truncate">
-                {post.lastDate ? <Countdown lastDate={post.lastDate} plain /> : '—'}
-              </span>
+              <span className="truncate">{post.lastDate ? <Countdown lastDate={post.lastDate} plain /> : '—'}</span>
             </span>
-            <span className="mt-0.5 text-[10px] font-medium text-muted">
-              <T en="Last Date" hi="अंतिम तिथि" />
-            </span>
+            <span className="text-[10px] font-medium text-muted"><T en="Last Date" hi="अंतिम तिथि" /></span>
           </div>
         </div>
       ) : null}
 
-      <div className="mt-auto flex items-center justify-between gap-2 border-t border-border pt-3.5">
-        <span className={`inline-flex min-w-0 items-center gap-1 rounded-pill px-2.5 py-1.5 text-[11px] font-bold ${status.tone}`}>
+      <div className="mt-auto flex items-center justify-between gap-2 border-t border-border pt-3">
+        <span className={`inline-flex min-w-0 items-center gap-1 rounded-full px-2.5 py-1 text-[10px] font-bold sm:text-[11px] ${status.tone}`}>
           <status.Icon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
           <span className="truncate">{status.label}</span>
         </span>
-        <span className="inline-flex shrink-0 items-center gap-1 rounded-btn px-2 text-xs font-bold text-primary-700 transition-colors group-hover:text-primary-800 dark:text-primary-300">
+        <span className="inline-flex shrink-0 items-center gap-1 text-[11px] font-bold text-primary-700 transition-colors group-hover:text-primary-800 dark:text-primary-300 sm:text-xs">
           <T en="View Details" hi="विवरण देखें" />
           <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
         </span>

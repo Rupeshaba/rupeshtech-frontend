@@ -43,7 +43,7 @@ export function HomeLinkBoard() {
   const posts = getAllPosts().filter((p) => !isExpiredPost(p));
 
   return (
-    <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+    <div className="grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-3">
       {BOARD_ORDER.map((slug) => {
         const cat = bySlug.get(slug);
         if (!cat) return null;
